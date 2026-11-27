@@ -1,0 +1,24 @@
+{
+  "id": "community.cinesa-espana",
+  "version": "1.0.0",
+  "name": "Cinesa España",
+  "description": "Cartelera actual de Cinesa España (actualizado diariamente)",
+  "logo": "https://www.cinesa.es/favicon.ico",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "cinesa",
+      "name": "Cinesa Ahora en Cines",
+      "extra": []
+    }
+  ],
+  "idPrefixes": [
+    "tt"
+  ]
+}
