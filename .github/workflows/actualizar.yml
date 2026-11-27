@@ -1,0 +1,35 @@
+name: Actualizar Cartelera Cinesa
+
+on:
+  schedule:
+    - cron: '0 6 * * *'   # Todos los días a las 7:00 hora España
+  workflow_dispatch:       # Permite ejecutarlo manualmente
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias
+        run: |
+          pip install requests beautifulsoup4
+
+      - name: Ejecutar script
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python actualizar.py
+
+      - name: Subir cambios
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add manifest.json catalog.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Actualización automática cartelera Cinesa $(date +'%Y-%m-%d')" && git push)
