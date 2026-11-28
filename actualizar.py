@@ -1,122 +1,94 @@
 import requests
-from bs4 import BeautifulSoup
 import json
 import os
 from datetime import datetime
 
-# Configuración
+# Configuración (el secret TMDB_API_KEY se configura en el repo:
+# Settings > Secrets and variables > Actions)
 TMDB_API_KEY = os.getenv("TMDB_API_KEY")
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
-BASE_URL = "https://www.cinesa.es"
-CARTELERA_URL = "https://www.cinesa.es/peliculas/"
+TMDB_BASE = "https://api.themoviedb.org/3"
+IMG = "https://image.tmdb.org/t/p"
 
-def limpiar_titulo_gemini(titulo_sucio):
-    """Limpia el título usando Gemini para quitar etiquetas comerciales"""
-    if not GEMINI_API_KEY:
-        return titulo_sucio
-    
-    prompt = f"""Limpia este título de película de Cinesa. 
-Quita palabras como: VOSE, ATMOS, 4DX, IMAX, 3D, Digital, Subtitulada, Doblada, etc.
-Devuelve SOLO el título limpio, nada más.
-
-Título: {titulo_sucio}"""
-
-    try:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key={GEMINI_API_KEY}"
-        payload = {
-            "contents": [{"parts": [{"text": prompt}]}]
-        }
-        r = requests.post(url, json=payload, timeout=15)
-        data = r.json()
-        return data["candidates"][0]["content"]["parts"][0]["text"].strip()
-    except Exception as e:
-        print(f"Error Gemini: {e}")
-        return titulo_sucio
+# NOTA IMPORTANTE: ya NO se intenta scrapear www.cinesa.es porque Cloudflare
+# bloquea las peticiones sin navegador ("Just a moment...") desde GitHub
+# Actions. Usamos la lista "Ahora en cines" de TMDB para España, que es la
+# cartelera real de las salas españolas (Cinesa incluida) y además devuelve
+# títulos limpios, sin etiquetas comerciales, por lo que Gemini deja de ser
+# necesario.
 
 
-def buscar_tmdb(titulo):
-    """Busca la película en TMDB filtrando por España"""
-    if not TMDB_API_KEY:
-        return None
-    
-    url = "https://api.themoviedb.org/3/search/movie"
-    params = {
-        "api_key": TMDB_API_KEY,
-        "query": titulo,
-        "language": "es-ES",
-        "region": "ES",
-        "include_adult": False
-    }
-    
-    try:
-        r = requests.get(url, params=params, timeout=10)
-        results = r.json().get("results", [])
-        if results:
-            return results[0]
-    except Exception as e:
-        print(f"Error TMDB: {e}")
-    return None
-
-
-def obtener_cartelera():
-    """Extrae las películas de la cartelera de Cinesa"""
-    headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-    }
-    
-    r = requests.get(CARTELERA_URL, headers=headers, timeout=15)
-    soup = BeautifulSoup(r.text, "html.parser")
-    
+def obtener_estrenos_es():
+    """Películas ahora en cines en España (TMDB 'now_playing', región ES)."""
     peliculas = []
-    # Nota: este selector puede necesitar ajuste si Cinesa cambia la web
-    cards = soup.select("article, .movie-card, .film-item, a[href*='/peliculas/']")
-    
-    for card in cards:
-        titulo_elem = card.select_one("h2, h3, .title, .movie-title")
-        if not titulo_elem:
-            continue
-            
-        titulo_sucio = titulo_elem.get_text(strip=True)
-        if not titulo_sucio or len(titulo_sucio) < 2:
-            continue
-            
-        titulo_limpio = limpiar_titulo_gemini(titulo_sucio)
-        tmdb = buscar_tmdb(titulo_limpio)
-        
-        if tmdb:
-            pelicula = {
-                "id": f"tt{tmdb.get('id')}" if not str(tmdb.get('id')).startswith('tt') else str(tmdb.get('id')),
-                "type": "movie",
-                "name": tmdb.get("title") or titulo_limpio,
-                "poster": f"https://image.tmdb.org/t/p/w500{tmdb['poster_path']}" if tmdb.get("poster_path") else None,
-                "background": f"https://image.tmdb.org/t/p/original{tmdb['backdrop_path']}" if tmdb.get("backdrop_path") else None,
-                "description": tmdb.get("overview"),
-                "releaseInfo": str(tmdb.get("release_date", ""))[:4],
-                "imdbRating": str(tmdb.get("vote_average", ""))
-            }
-            peliculas.append(pelicula)
-            print(f"✓ {titulo_limpio}")
-        else:
-            print(f"✗ No encontrada en TMDB: {titulo_limpio}")
-    
-    # Eliminar duplicados
+    for page in (1, 2):
+        r = requests.get(
+            f"{TMDB_BASE}/movie/now_playing",
+            params={
+                "api_key": TMDB_API_KEY,
+                "language": "es-ES",
+                "region": "ES",
+                "page": page,
+            },
+            timeout=15,
+        )
+        r.raise_for_status()
+        peliculas += r.json().get("results", [])
+    return peliculas
+
+
+def obtener_imdb_id(tmdb_id):
+    """Convierte el ID de TMDB en el ID real de IMDb (tt...)."""
+    r = requests.get(
+        f"{TMDB_BASE}/movie/{tmdb_id}/external_ids",
+        params={"api_key": TMDB_API_KEY},
+        timeout=10,
+    )
+    r.raise_for_status()
+    return r.json().get("imdb_id")
+
+
+def main():
+    print(f"Actualizando cartelera Cinesa - {datetime.now()}")
+    if not TMDB_API_KEY:
+        raise SystemExit("Falta el secret TMDB_API_KEY en el repositorio")
+
+    hoy = datetime.now().strftime("%Y%m%d")
+    metas = []
     vistos = set()
-    unicas = []
-    for p in peliculas:
-        if p["name"] not in vistos:
-            vistos.add(p["name"])
-            unicas.append(p)
-    
-    return unicas
 
+    for peli in obtener_estrenos_es():
+        tmdb_id = peli.get("id")
+        if not tmdb_id or tmdb_id in vistos:
+            continue
+        vistos.add(tmdb_id)
 
-def generar_manifest(peliculas):
-    """Genera el manifest.json compatible con Nuvio/Stremio"""
+        try:
+            imdb = obtener_imdb_id(tmdb_id)
+        except Exception as e:
+            print(f"Error IMDb para TMDB {tmdb_id}: {e}")
+            continue
+        if not imdb:
+            continue
+
+        meta = {
+            "id": imdb,
+            "type": "movie",
+            "name": peli.get("title") or peli.get("original_title"),
+            "poster": f"{IMG}/w500{peli['poster_path']}" if peli.get("poster_path") else None,
+            "background": f"{IMG}/original{peli['backdrop_path']}" if peli.get("backdrop_path") else None,
+            "description": peli.get("overview"),
+            "releaseInfo": str(peli.get("release_date", ""))[:4],
+            "imdbRating": str(peli.get("vote_average", "")),
+        }
+        metas.append(meta)
+        print(f"OK  {meta['name']} ({imdb})")
+
     manifest = {
         "id": "community.cinesa-espana",
-        "version": "1.0.0",
+        # La versión cambia cada día para que Nuvio refresque la caché del catálogo
+        "version": f"1.0.{hoy}",
         "name": "Cinesa España",
-        "description": "Cartelera actual de Cinesa España (actualizado diariamente)",
+        "description": f"Cartelera actual de Cinesa España (actualizada el {hoy[:4]}-{hoy[4:6]}-{hoy[6:]})",
         "logo": "https://www.cinesa.es/favicon.ico",
         "resources": ["catalog"],
         "types": ["movie"],
@@ -125,34 +97,21 @@ def generar_manifest(peliculas):
                 "type": "movie",
                 "id": "cinesa",
                 "name": "Cinesa Ahora en Cines",
-                "extra": []
+                "extra": [],
             }
         ],
-        "idPrefixes": ["tt"]
+        "idPrefixes": ["tt"],
     }
-    
-    # Guardamos también el catálogo de metas
-    catalog = {
-        "metas": peliculas
-    }
-    
-    return manifest, catalog
+    catalog = {"metas": metas}
 
-
-def main():
-    print(f"Actualizando cartelera Cinesa - {datetime.now()}")
-    peliculas = obtener_cartelera()
-    print(f"\nTotal películas encontradas: {len(peliculas)}")
-    
-    manifest, catalog = generar_manifest(peliculas)
-    
     with open("manifest.json", "w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
-    
     with open("catalog.json", "w", encoding="utf-8") as f:
         json.dump(catalog, f, ensure_ascii=False, indent=2)
-    
-    print("Archivos generados: manifest.json y catalog.json")
+
+    print(f"\nTotal peliculas: {len(metas)}")
+    if not metas:
+        raise SystemExit("El catalogo salio vacio: revisa la clave de TMDB")
 
 
 if __name__ == "__main__":
