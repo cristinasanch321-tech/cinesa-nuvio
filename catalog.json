@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Los juegos del hambre: Amanecer en la cosecha",
       "poster": "https://image.tmdb.org/t/p/w500/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
-      "background": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "background": "https://image.tmdb.org/t/p/original/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
       "description": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
       "releaseInfo": "2026",
       "imdbRating": "7.7"
@@ -18,7 +18,7 @@
       "background": "https://image.tmdb.org/t/p/original/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
       "description": "Los refuerzos se han desviado para combatir los incendios forestales y se han cortado todas las comunicaciones. El jefe del puesto policial de Hope, Bum-seok, y la agente Sung-ae luchan por defender un pueblo de ancianos, mientras que en las montañas, Sung-ki y los lugareños que se han lanzado a la búsqueda de la bestia se ven, por el contrario, acosados por ella. Lo que comienza como ignorancia siembra la semilla del desastre, que se intensifica a través del conflicto humano hasta convertirse en una tragedia de proporciones cósmicas.",
       "releaseInfo": "2026",
-      "imdbRating": "6.906"
+      "imdbRating": "6.9"
     },
     {
       "id": "tt45368240",
@@ -28,7 +28,7 @@
       "background": "https://image.tmdb.org/t/p/original/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "description": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
       "releaseInfo": "2026",
-      "imdbRating": "8.541"
+      "imdbRating": "8.449"
     },
     {
       "id": "tt38077943",
@@ -38,7 +38,17 @@
       "background": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "description": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
       "releaseInfo": "2026",
-      "imdbRating": "6.412"
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt34890576",
+      "type": "movie",
+      "name": "Clayface",
+      "poster": "https://image.tmdb.org/t/p/w500/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
+      "background": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "description": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.388"
     },
     {
       "id": "tt29611136",
@@ -48,7 +58,7 @@
       "background": "https://image.tmdb.org/t/p/original/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "description": "Una pescadora vive en la periferia de un pueblo costero; es soltera, apestosa y objeto de burlas constantes. Un día, harta de sus estirados y estrechos vecinos, encarga un marido de mimbre para ella.",
       "releaseInfo": "2026",
-      "imdbRating": "7.5"
+      "imdbRating": "7.54"
     },
     {
       "id": "tt27988879",
@@ -58,17 +68,7 @@
       "background": "https://image.tmdb.org/t/p/original/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
       "description": "Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores.",
       "releaseInfo": "2026",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt37281055",
-      "type": "movie",
-      "name": "Buddy",
-      "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg",
-      "description": "Un mágico unicornio naranja que canta retiene a su elenco como rehén en una dimensión surrealista de programa de televisión, mientras se vuelve cada vez más demente.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.694"
+      "imdbRating": "7.449"
     },
     {
       "id": "tt34966140",
@@ -81,6 +81,16 @@
       "imdbRating": "7.2"
     },
     {
+      "id": "tt38773219",
+      "type": "movie",
+      "name": "Scrooge y los fantasmas de la Navidad",
+      "poster": "https://image.tmdb.org/t/p/w500/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+      "background": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "description": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.532"
+    },
+    {
       "id": "tt34384661",
       "type": "movie",
       "name": "Godzilla Minus Zero",
@@ -91,24 +101,14 @@
       "imdbRating": "7.638"
     },
     {
-      "id": "tt38773219",
+      "id": "tt37281055",
       "type": "movie",
-      "name": "Scrooge y los fantasmas de la Navidad",
-      "poster": "https://image.tmdb.org/t/p/w500/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-      "background": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "description": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+      "name": "Buddy",
+      "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg",
+      "description": "Un mágico unicornio naranja que canta retiene a su elenco como rehén en una dimensión surrealista de programa de televisión, mientras se vuelve cada vez más demente.",
       "releaseInfo": "2026",
-      "imdbRating": "7.54"
-    },
-    {
-      "id": "tt34890576",
-      "type": "movie",
-      "name": "Clayface",
-      "poster": "https://image.tmdb.org/t/p/w500/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
-      "background": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-      "description": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.402"
+      "imdbRating": "6.7"
     },
     {
       "id": "tt2056785",
@@ -118,7 +118,7 @@
       "background": "https://image.tmdb.org/t/p/original/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
       "description": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—.",
       "releaseInfo": "2026",
-      "imdbRating": "8.451"
+      "imdbRating": "8.5"
     },
     {
       "id": "tt36823912",
@@ -128,7 +128,17 @@
       "background": "https://image.tmdb.org/t/p/original/kkierrbus8z4QpsexmSg8QSKqak.jpg",
       "description": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
       "releaseInfo": "2026",
-      "imdbRating": "7.5"
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt36408401",
+      "type": "movie",
+      "name": "Las nuevas desventuras de Cliff Booth",
+      "poster": "https://image.tmdb.org/t/p/w500/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
+      "background": "https://image.tmdb.org/t/p/original/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
+      "description": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7"
     },
     {
       "id": "tt2321555",
@@ -138,7 +148,17 @@
       "background": "https://image.tmdb.org/t/p/original/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
       "description": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
       "releaseInfo": "2026",
-      "imdbRating": "7.351"
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt35866986",
+      "type": "movie",
+      "name": "Como robar un banco",
+      "poster": "https://image.tmdb.org/t/p/w500/xS35fgWgRdF2em5MGxg5WG9dPKd.jpg",
+      "background": "https://image.tmdb.org/t/p/original/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
+      "description": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.534"
     },
     {
       "id": "tt14523706",
@@ -149,6 +169,16 @@
       "description": "Akemi Homura, que se convirtió en un demonio por su devoción a Madoka Kaname. En un mundo recién creado, las chicas mágicas vuelven a aparecer. Los engranajes del mundo de Puella Magi Madoka Magica comienzan a girar lentamente de nuevo.",
       "releaseInfo": "2026",
       "imdbRating": "8.0"
+    },
+    {
+      "id": "tt15799564",
+      "type": "movie",
+      "name": "Wild Horse Nine",
+      "poster": "https://image.tmdb.org/t/p/w500/bLDrHn76oiNYiELv1qw3Tfdkqc8.jpg",
+      "background": "https://image.tmdb.org/t/p/original/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+      "description": "Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris y Lee son enviados desde Santiago a la Isla de Pascua por su jefa de la oficina, MJ. Entre las emblemáticas estatuas de la isla, y mientras los veteranos compañeros lidian con sus oscuros pasados ​​y conspiraciones actuales, el nuevo vínculo que Chris establece con un par de estudiantes rebeldes amenaza con desbaratar el viaje de todos a este remoto paraíso.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.937"
     },
     {
       "id": "tt39399214",
@@ -168,37 +198,7 @@
       "background": "https://image.tmdb.org/t/p/original/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
       "description": "Una francotiradora del ejército utiliza sus habilidades para proteger a su hija de un escuadrón de máquinas asesinas que escapó de una base militar secreta, mientras unos mercenarios intentan contenerla.",
       "releaseInfo": "2026",
-      "imdbRating": "5.7"
-    },
-    {
-      "id": "tt36408401",
-      "type": "movie",
-      "name": "Las nuevas desventuras de Cliff Booth",
-      "poster": "https://image.tmdb.org/t/p/w500/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
-      "background": "https://image.tmdb.org/t/p/original/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
-      "description": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.929"
-    },
-    {
-      "id": "tt35866986",
-      "type": "movie",
-      "name": "Como robar un banco",
-      "poster": "https://image.tmdb.org/t/p/w500/xS35fgWgRdF2em5MGxg5WG9dPKd.jpg",
-      "background": "https://image.tmdb.org/t/p/original/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
-      "description": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.582"
-    },
-    {
-      "id": "tt15799564",
-      "type": "movie",
-      "name": "Wild Horse Nine",
-      "poster": "https://image.tmdb.org/t/p/w500/bLDrHn76oiNYiELv1qw3Tfdkqc8.jpg",
-      "background": "https://image.tmdb.org/t/p/original/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
-      "description": "Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris y Lee son enviados desde Santiago a la Isla de Pascua por su jefa de la oficina, MJ. Entre las emblemáticas estatuas de la isla, y mientras los veteranos compañeros lidian con sus oscuros pasados ​​y conspiraciones actuales, el nuevo vínculo que Chris establece con un par de estudiantes rebeldes amenaza con desbaratar el viaje de todos a este remoto paraíso.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9"
+      "imdbRating": "5.761"
     },
     {
       "id": "tt13609648",
@@ -208,27 +208,7 @@
       "background": "https://image.tmdb.org/t/p/original/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
       "description": "Una historia de amor, familia y hermandad basada en *Sentido y sensibilidad* de Jane Austen.",
       "releaseInfo": "2026",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt36841161",
-      "type": "movie",
-      "name": "La oveja Shaun: Misión calabaza",
-      "poster": "https://image.tmdb.org/t/p/w500/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg",
-      "background": "https://image.tmdb.org/t/p/original/mG8tVv1RPAKnARWxKTND5dRgMpw.jpg",
-      "description": "En la víspera de Halloween en la granja Mossy Bottom, la emoción se convierte en consternación cuando el torpe granjero arruina el huerto de calabazas. Shaun intenta arreglarlo mediante experimentos científicos, pero las cosas se tuercen cuando aparece una bestia salvaje en el bosque.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.328"
-    },
-    {
-      "id": "tt10794054",
-      "type": "movie",
-      "name": "Oro sin ley",
-      "poster": "https://image.tmdb.org/t/p/w500/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
-      "background": "https://image.tmdb.org/t/p/original/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
-      "description": "Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
-      "releaseInfo": "2026",
-      "imdbRating": "7.04"
+      "imdbRating": "7.216"
     },
     {
       "id": "tt0087182",
@@ -241,6 +221,26 @@
       "imdbRating": "6.197"
     },
     {
+      "id": "tt36841161",
+      "type": "movie",
+      "name": "La oveja Shaun: Misión calabaza",
+      "poster": "https://image.tmdb.org/t/p/w500/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg",
+      "background": "https://image.tmdb.org/t/p/original/mG8tVv1RPAKnARWxKTND5dRgMpw.jpg",
+      "description": "En la víspera de Halloween en la granja Mossy Bottom, la emoción se convierte en consternación cuando el torpe granjero arruina el huerto de calabazas. Shaun intenta arreglarlo mediante experimentos científicos, pero las cosas se tuercen cuando aparece una bestia salvaje en el bosque.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.331"
+    },
+    {
+      "id": "tt10794054",
+      "type": "movie",
+      "name": "Oro sin ley",
+      "poster": "https://image.tmdb.org/t/p/w500/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
+      "background": "https://image.tmdb.org/t/p/original/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
+      "description": "Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
+      "releaseInfo": "2026",
+      "imdbRating": "7.031"
+    },
+    {
       "id": "tt39143902",
       "type": "movie",
       "name": "Leviticus",
@@ -248,7 +248,7 @@
       "background": "https://image.tmdb.org/t/p/original/8stjEyaNvZrWAgLODiJoeBDmxza.jpg",
       "description": "Dos adolescentes en un pequeño pueblo rural son atormentados por una violenta entidad sobrenatural que adopta la forma de la persona que más desean.",
       "releaseInfo": "2026",
-      "imdbRating": "6.815"
+      "imdbRating": "6.821"
     },
     {
       "id": "tt35298123",
@@ -268,7 +268,7 @@
       "background": "https://image.tmdb.org/t/p/original/sUPFV7bilTqMRILfbUgpbV4Aj9n.jpg",
       "description": "En lo más profundo de los bosques de la Oklahoma rural, el carismático y musicalmente dotado Amziah King lidera una banda de inadaptados que tocan bluegrass mientras supervisa la principal operación de fabricación de miel del pueblo. Cuando la hija adoptiva de Amziah, Kateri, regresa inesperadamente, él trata de renovar su conexión y crear un negocio familiar. Pero el juego de la miel es despiadado, y los rivales de Amziah amenazan con destruir todo lo que ha construido.",
       "releaseInfo": "2026",
-      "imdbRating": "6.677"
+      "imdbRating": "6.6"
     },
     {
       "id": "tt32104007",
@@ -281,16 +281,6 @@
       "imdbRating": "7.688"
     },
     {
-      "id": "tt34374553",
-      "type": "movie",
-      "name": "Victorian Psycho",
-      "poster": "https://image.tmdb.org/t/p/w500/2r09thBfqsWkoyGVtrxc00uYpSy.jpg",
-      "background": "https://image.tmdb.org/t/p/original/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
-      "description": "En 1858, la misteriosa institutriz Winifred Notty llega a Ensor House para educar a los hijos de la familia. Su disciplina extrema y su inquietante presencia despiertan sospechas, mientras los empleados de la mansión comienzan a desaparecer sin dejar rastro. Los dueños pronto descubren que tras su apariencia impecable se esconden secretos perturbadores.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.571"
-    },
-    {
       "id": "tt35727399",
       "type": "movie",
       "name": "Ratones al ataque: Operación Navidad",
@@ -301,14 +291,14 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt36842933",
+      "id": "tt34374553",
       "type": "movie",
-      "name": "Tiempos de ilusión",
-      "poster": "https://image.tmdb.org/t/p/w500/ku7zVdj7yUZn71cG6YvCoC3Rxjm.jpg",
-      "background": "https://image.tmdb.org/t/p/original/l1fhfzNclQcp4oBz550KMY0CTre.jpg",
-      "description": "1985. Vincent, de casi 13 años, vive en las afueras de París en el seno de una familia de clase media, entre un hermano mayor distante y unos padres en conflicto constante. Aunque ya no es un niño pero tampoco un adulto, la película sigue sus reflexiones y dudas sobre la identidad, la amistad y la familia, así como sus interrogantes acerca de la religión, el deseo y el amor.",
+      "name": "Victorian Psycho",
+      "poster": "https://image.tmdb.org/t/p/w500/2r09thBfqsWkoyGVtrxc00uYpSy.jpg",
+      "background": "https://image.tmdb.org/t/p/original/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
+      "description": "En 1858, la misteriosa institutriz Winifred Notty llega a Ensor House para educar a los hijos de la familia. Su disciplina extrema y su inquietante presencia despiertan sospechas, mientras los empleados de la mansión comienzan a desaparecer sin dejar rastro. Los dueños pronto descubren que tras su apariencia impecable se esconden secretos perturbadores.",
       "releaseInfo": "2026",
-      "imdbRating": "7.279"
+      "imdbRating": "6.6"
     },
     {
       "id": "tt39602215",
@@ -321,6 +311,16 @@
       "imdbRating": "7.5"
     },
     {
+      "id": "tt36842933",
+      "type": "movie",
+      "name": "Tiempos de ilusión",
+      "poster": "https://image.tmdb.org/t/p/w500/ku7zVdj7yUZn71cG6YvCoC3Rxjm.jpg",
+      "background": "https://image.tmdb.org/t/p/original/l1fhfzNclQcp4oBz550KMY0CTre.jpg",
+      "description": "1985. Vincent, de casi 13 años, vive en las afueras de París en el seno de una familia de clase media, entre un hermano mayor distante y unos padres en conflicto constante. Aunque ya no es un niño pero tampoco un adulto, la película sigue sus reflexiones y dudas sobre la identidad, la amistad y la familia, así como sus interrogantes acerca de la religión, el deseo y el amor.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.269"
+    },
+    {
       "id": "tt25399154",
       "type": "movie",
       "name": "Rose",
@@ -328,7 +328,7 @@
       "background": "https://image.tmdb.org/t/p/original/1KUzZMCBOtInUFoGUEJJsQyQKVi.jpg",
       "description": "En medio de la agitación de la Guerra de los Treinta Años, un misterioso soldado aparece en una apartada aldea protestante afirmando ser el heredero de una mansión abandonada hace mucho tiempo. Su búsqueda de reconocimiento y aceptación se ve complicada por un secreto: ha llegado a la aldea bajo una identidad y un nombre falsos, y fingiendo pertenecer a otro género. Sin embargo, Rose —que es el verdadero nombre del soldado— no se detendrá ante nada para lograr sus objetivos.",
       "releaseInfo": "2026",
-      "imdbRating": "7.636"
+      "imdbRating": "7.641"
     },
     {
       "id": "tt35518109",
@@ -341,16 +341,6 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt0117883",
-      "type": "movie",
-      "name": "Tesis",
-      "poster": "https://image.tmdb.org/t/p/w500/lqIQE6VfShKU07cUX2J7OE6Y9aX.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vqSnB2T6qgU3in8scPkAYqV7kBR.jpg",
-      "description": "Ángela, licenciada en ciencias de la información, prepara su tesis sobre la violencia audiovisual. Su director, Figueroa, se compromete a buscarle películas, mientras que un amigo, Chema, la invita a su casa a una sesión de cine gore y pornográfico. Figueroa descubre en la videoteca de la Facultad unas galerías con cientos de videocintas. Poco después muere en extrañas circunstancias. Ángela descubre el cadáver y se da cuenta de que ha sufrido un infarto mientras veía una cinta de vídeo. Ángela se hace con la cinta y hace un terrible descubrimiento: se trata de una snuff movie, una película ilegal en la que se filma al asesinato real de gente inocente. La joven comienza a sospechar que en la Facultad existe una red de tráfico de este tipo de películas. Pero, ¿quién es el responsable de ella?",
-      "releaseInfo": "1996",
-      "imdbRating": "7.493"
-    },
-    {
       "id": "tt36639956",
       "type": "movie",
       "name": "Chico de hierro",
@@ -358,7 +348,17 @@
       "background": "https://image.tmdb.org/t/p/original/15xJ819H4W6bBt5buS9wHJ86HTp.jpg",
       "description": "En la Francia rural, Christophe (10 años) intenta estar a la altura de su padre, un hombre rígido y distante, en la granja familiar. Sin embargo, el niño empieza a inclinarse y a desplomarse sin previo aviso: en el tractor, en la escuela, durante la cena... Un médico encuentra la solución: Christophe debe llevar un corsé de hierro para mantenerse erguido. Obligado a reinventar su vida lejos de la granja, Christophe descubre una nueva pasión por la música, conoce a una nueva amiga y la sigue en sus primeras travesuras. Pero ¿acaso servirá todo esto para corregir lo que está desequilibrado?",
       "releaseInfo": "2026",
-      "imdbRating": "8.175"
+      "imdbRating": "8.159"
+    },
+    {
+      "id": "tt0117883",
+      "type": "movie",
+      "name": "Tesis",
+      "poster": "https://image.tmdb.org/t/p/w500/lqIQE6VfShKU07cUX2J7OE6Y9aX.jpg",
+      "background": "https://image.tmdb.org/t/p/original/vqSnB2T6qgU3in8scPkAYqV7kBR.jpg",
+      "description": "Ángela, licenciada en ciencias de la información, prepara su tesis sobre la violencia audiovisual. Su director, Figueroa, se compromete a buscarle películas, mientras que un amigo, Chema, la invita a su casa a una sesión de cine gore y pornográfico. Figueroa descubre en la videoteca de la Facultad unas galerías con cientos de videocintas. Poco después muere en extrañas circunstancias. Ángela descubre el cadáver y se da cuenta de que ha sufrido un infarto mientras veía una cinta de vídeo. Ángela se hace con la cinta y hace un terrible descubrimiento: se trata de una snuff movie, una película ilegal en la que se filma al asesinato real de gente inocente. La joven comienza a sospechar que en la Facultad existe una red de tráfico de este tipo de películas. Pero, ¿quién es el responsable de ella?",
+      "releaseInfo": "1996",
+      "imdbRating": "7.5"
     },
     {
       "id": "tt32252801",
@@ -381,14 +381,14 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt46055956",
+      "id": "tt27802226",
       "type": "movie",
-      "name": "Back to the Beginning: La despedida de Ozzy",
-      "poster": "https://image.tmdb.org/t/p/w500/iO8vwdtmOivoyUguheJtDLXp2Gq.jpg",
-      "background": "https://image.tmdb.org/t/p/original/hFIhPUW8oO2EJYXLAuWFMJBzjsR.jpg",
-      "description": "Back to the Beginning fue un concierto benéfico de la banda inglesa de heavy metal Black Sabbath, acompañados por más artistas. Tuvo lugar el 5 de julio de 2025 en Villa Park en Aston, Birmingham, Inglaterra, muy cerca de donde se formó la banda en 1968. El evento concluyó con las últimas actuaciones en vivo tanto de Black Sabbath como del cantante Ozzy Osbourne; también marcó la primera vez desde 2005 que la formación original de la banda (Osbourne, Tony Iommi, Geezer Butler y Bill Ward) había actuado juntos en vivo. Osbourne, que ya no podía caminar debido a la enfermedad avanzada de Parkinson, cantaba mientras estaba sentada en un trono. Diecisiete días después del espectáculo, Osbourne murió a la edad de 76 años. El beneficio recaudado ascendió a 140 millones de euros, y será donado a Acorns Children's Hospice, Birmingham Children's Hospital y Cure Parkinson.",
+      "name": "Noche y día, de Virginia Woolf",
+      "poster": "https://image.tmdb.org/t/p/w500/f66LddXl1UajRnWnQ7M5M3mciEH.jpg",
+      "background": "https://image.tmdb.org/t/p/original/1whoQ0wcc0GE7a5cSNG6CEhGMYu.jpg",
+      "description": "En el Londres de 1910, Katharine Hilbery  hace todo lo posible por evitar el amor y el matrimonio. Su rechazo se acentúa especialmente ante William, un viejo amigo de la familia que sus padres han elegido como candidato para ella. Frente a esa expectativa, la joven mantiene un marcado interés por las investigaciones científicas y una profunda pasión por la astronomía. Sin embargo, la situación da un giro decisivo cuando su padre, el señor Hilbery, la descubre asistiendo a una conferencia de astronomía exclusiva para hombres. Tras sorprenderla allí, la obliga a abandonar sus investigaciones científicas y a aceptar la propuesta de matrimonio de William. En medio de esa imposición familiar, Katharine conoce a Mary, una sufragista de espíritu libre. Será precisamente Mary quien la anime a dar un paso adelante, solicitar el ingreso en Cambridge y seguir persiguiendo su pasión por la astronomía.",
       "releaseInfo": "2026",
-      "imdbRating": "10.0"
+      "imdbRating": "6.3"
     }
   ]
 }
