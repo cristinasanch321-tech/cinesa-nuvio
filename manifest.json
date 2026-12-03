@@ -1,8 +1,8 @@
 {
   "id": "community.cinesa-espana",
-  "version": "1.0.20261202",
+  "version": "1.0.20261203",
   "name": "Cinesa España",
-  "description": "Cartelera actual de Cinesa España (actualizada el 2026-12-02)",
+  "description": "Cartelera actual de Cinesa España (actualizada el 2026-12-03)",
   "logo": "https://www.cinesa.es/favicon.ico",
   "resources": [
     "catalog"
