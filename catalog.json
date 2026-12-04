@@ -5,10 +5,10 @@
       "type": "movie",
       "name": "Los juegos del hambre: Amanecer en la cosecha",
       "poster": "https://image.tmdb.org/t/p/w500/jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
-      "background": "https://image.tmdb.org/t/p/original/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+      "background": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "description": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
       "releaseInfo": "2026",
-      "imdbRating": "7.6"
+      "imdbRating": "7.7"
     },
     {
       "id": "tt45368240",
@@ -18,7 +18,7 @@
       "background": "https://image.tmdb.org/t/p/original/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "description": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
       "releaseInfo": "2026",
-      "imdbRating": "8.418"
+      "imdbRating": "8.413"
     },
     {
       "id": "tt38077943",
@@ -28,7 +28,7 @@
       "background": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "description": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
       "releaseInfo": "2026",
-      "imdbRating": "6.525"
+      "imdbRating": "6.453"
     },
     {
       "id": "tt27369017",
@@ -38,7 +38,7 @@
       "background": "https://image.tmdb.org/t/p/original/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
       "description": "Los refuerzos se han desviado para combatir los incendios forestales y se han cortado todas las comunicaciones. El jefe del puesto policial de Hope, Bum-seok, y la agente Sung-ae luchan por defender un pueblo de ancianos, mientras que en las montañas, Sung-ki y los lugareños que se han lanzado a la búsqueda de la bestia se ven, por el contrario, acosados por ella. Lo que comienza como ignorancia siembra la semilla del desastre, que se intensifica a través del conflicto humano hasta convertirse en una tragedia de proporciones cósmicas.",
       "releaseInfo": "2026",
-      "imdbRating": "6.913"
+      "imdbRating": "6.915"
     },
     {
       "id": "tt29611136",
@@ -48,17 +48,7 @@
       "background": "https://image.tmdb.org/t/p/original/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "description": "Una pescadora vive en la periferia de un pueblo costero; es soltera, apestosa y objeto de burlas constantes. Un día, harta de sus estirados y estrechos vecinos, encarga un marido de mimbre para ella.",
       "releaseInfo": "2026",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt27988879",
-      "type": "movie",
-      "name": "Ramayana: El Nacimiento de una Leyenda",
-      "poster": "https://image.tmdb.org/t/p/w500/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg",
-      "background": "https://image.tmdb.org/t/p/original/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-      "description": "Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.438"
+      "imdbRating": "7.504"
     },
     {
       "id": "tt34966140",
@@ -68,24 +58,24 @@
       "background": "https://image.tmdb.org/t/p/original/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
       "description": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
       "releaseInfo": "2026",
-      "imdbRating": "7.237"
+      "imdbRating": "7.2"
     },
     {
-      "id": "tt38773219",
+      "id": "tt27988879",
       "type": "movie",
-      "name": "Scrooge y los fantasmas de la Navidad",
-      "poster": "https://image.tmdb.org/t/p/w500/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-      "background": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "description": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+      "name": "Ramayana: El Nacimiento de una Leyenda",
+      "poster": "https://image.tmdb.org/t/p/w500/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg",
+      "background": "https://image.tmdb.org/t/p/original/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+      "description": "Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores.",
       "releaseInfo": "2026",
-      "imdbRating": "7.52"
+      "imdbRating": "7.4"
     },
     {
       "id": "tt34384661",
       "type": "movie",
       "name": "Godzilla Minus Zero",
       "poster": "https://image.tmdb.org/t/p/w500/2B7ZSUutCgwUAE5U0X7WlD8yiun.jpg",
-      "background": "https://image.tmdb.org/t/p/original/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+      "background": "https://image.tmdb.org/t/p/original/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
       "description": "La guerra dejó a Japón en la ruina, y Godzilla lo sumió en una situación aún peor. Han pasado dos años desde entonces, y el país ha librado una lucha ardua por recuperarse y finalmente retomar su vida cotidiana. Justo cuando la humanidad lograba aferrarse a una paz duramente conquistada, una nueva amenaza irrumpe, aplastando la esperanza en un instante.",
       "releaseInfo": "2026",
       "imdbRating": "7.6"
@@ -95,20 +85,20 @@
       "type": "movie",
       "name": "Noche de paz 2",
       "poster": "https://image.tmdb.org/t/p/w500/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
-      "background": "https://image.tmdb.org/t/p/original/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+      "background": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
       "description": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
       "releaseInfo": "2026",
-      "imdbRating": "6.85"
+      "imdbRating": "6.633"
     },
     {
-      "id": "tt36823912",
+      "id": "tt38773219",
       "type": "movie",
-      "name": "El niño",
-      "poster": "https://image.tmdb.org/t/p/w500/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
-      "background": "https://image.tmdb.org/t/p/original/kkierrbus8z4QpsexmSg8QSKqak.jpg",
-      "description": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
+      "name": "Scrooge y los fantasmas de la Navidad",
+      "poster": "https://image.tmdb.org/t/p/w500/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+      "background": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "description": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
       "releaseInfo": "2026",
-      "imdbRating": "7.735"
+      "imdbRating": "7.522"
     },
     {
       "id": "tt37281055",
@@ -118,7 +108,17 @@
       "background": "https://image.tmdb.org/t/p/original/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg",
       "description": "Un mágico unicornio naranja que canta retiene a su elenco como rehén en una dimensión surrealista de programa de televisión, mientras se vuelve cada vez más demente.",
       "releaseInfo": "2026",
-      "imdbRating": "6.7"
+      "imdbRating": "6.695"
+    },
+    {
+      "id": "tt36823912",
+      "type": "movie",
+      "name": "El niño",
+      "poster": "https://image.tmdb.org/t/p/w500/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
+      "background": "https://image.tmdb.org/t/p/original/kkierrbus8z4QpsexmSg8QSKqak.jpg",
+      "description": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9"
     },
     {
       "id": "tt2321555",
@@ -128,7 +128,7 @@
       "background": "https://image.tmdb.org/t/p/original/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
       "description": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
       "releaseInfo": "2026",
-      "imdbRating": "7.4"
+      "imdbRating": "7.425"
     },
     {
       "id": "tt15799564",
@@ -138,7 +138,7 @@
       "background": "https://image.tmdb.org/t/p/original/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
       "description": "Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris y Lee son enviados desde Santiago a la Isla de Pascua por su jefa de la oficina, MJ. Entre las emblemáticas estatuas de la isla, y mientras los veteranos compañeros lidian con sus oscuros pasados ​​y conspiraciones actuales, el nuevo vínculo que Chris establece con un par de estudiantes rebeldes amenaza con desbaratar el viaje de todos a este remoto paraíso.",
       "releaseInfo": "2026",
-      "imdbRating": "7.899"
+      "imdbRating": "7.908"
     },
     {
       "id": "tt35866986",
@@ -148,27 +148,7 @@
       "background": "https://image.tmdb.org/t/p/original/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
       "description": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
       "releaseInfo": "2026",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt32268691",
-      "type": "movie",
-      "name": "Aniquilación",
-      "poster": "https://image.tmdb.org/t/p/w500/bKq74yT1Gca4JCd7E6IAHPLWBg0.jpg",
-      "background": "https://image.tmdb.org/t/p/original/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
-      "description": "Una francotiradora del ejército utiliza sus habilidades para proteger a su hija de un escuadrón de máquinas asesinas que escapó de una base militar secreta, mientras unos mercenarios intentan contenerla.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.754"
-    },
-    {
-      "id": "tt14523706",
-      "type": "movie",
-      "name": "Puella Magi Madoka Magica. La película: La noche de Walpurgis - El ascenso",
-      "poster": "https://image.tmdb.org/t/p/w500/9szX9jqjCwrBVp4Ggo98dJvyeOZ.jpg",
-      "background": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg",
-      "description": "Akemi Homura, que se convirtió en un demonio por su devoción a Madoka Kaname. En un mundo recién creado, las chicas mágicas vuelven a aparecer. Los engranajes del mundo de Puella Magi Madoka Magica comienzan a girar lentamente de nuevo.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
+      "imdbRating": "6.589"
     },
     {
       "id": "tt38058097",
@@ -178,17 +158,7 @@
       "background": "https://image.tmdb.org/t/p/original/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg",
       "description": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
       "releaseInfo": "2026",
-      "imdbRating": "8.009"
-    },
-    {
-      "id": "tt39399214",
-      "type": "movie",
-      "name": "Gungo y Los Juegos Cavernícolas",
-      "poster": "https://image.tmdb.org/t/p/w500/gv9Mmo1jhwtHfEoNKIUVy1EWzpg.jpg",
-      "background": "https://image.tmdb.org/t/p/original/upxQBHRpgUJx33d1iG6rpzg0M5S.jpg",
-      "description": "",
-      "releaseInfo": "2026",
-      "imdbRating": "8.955"
+      "imdbRating": "7.9"
     },
     {
       "id": "tt0087182",
@@ -201,54 +171,24 @@
       "imdbRating": "6.2"
     },
     {
-      "id": "tt32329539",
+      "id": "tt32268691",
       "type": "movie",
-      "name": "Crawlers (Arácnidos)",
-      "poster": "https://image.tmdb.org/t/p/w500/lsSu0VlpdnQgNer3EYp81444awE.jpg",
-      "background": "https://image.tmdb.org/t/p/original/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
-      "description": "Cuando un hombre regresa de un viaje albergando sin saberlo una nueva raza de arácnidos, los habitantes de un bloque de apartamentos son puestos en cuarentena y abandonados a su suerte contra una plaga de arañas venenosas.",
+      "name": "Aniquilación",
+      "poster": "https://image.tmdb.org/t/p/w500/bKq74yT1Gca4JCd7E6IAHPLWBg0.jpg",
+      "background": "https://image.tmdb.org/t/p/original/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
+      "description": "Una francotiradora del ejército utiliza sus habilidades para proteger a su hija de un escuadrón de máquinas asesinas que escapó de una base militar secreta, mientras unos mercenarios intentan contenerla.",
       "releaseInfo": "2026",
-      "imdbRating": "6.1"
+      "imdbRating": "5.735"
     },
     {
-      "id": "tt10794054",
+      "id": "tt14523706",
       "type": "movie",
-      "name": "Oro sin ley",
-      "poster": "https://image.tmdb.org/t/p/w500/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
-      "background": "https://image.tmdb.org/t/p/original/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
-      "description": "Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
+      "name": "Puella Magi Madoka Magica. La película: La noche de Walpurgis - El ascenso",
+      "poster": "https://image.tmdb.org/t/p/w500/9szX9jqjCwrBVp4Ggo98dJvyeOZ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg",
+      "description": "Akemi Homura, que se convirtió en un demonio por su devoción a Madoka Kaname. En un mundo recién creado, las chicas mágicas vuelven a aparecer. Los engranajes del mundo de Puella Magi Madoka Magica comienzan a girar lentamente de nuevo.",
       "releaseInfo": "2026",
-      "imdbRating": "7.057"
-    },
-    {
-      "id": "tt32332915",
-      "type": "movie",
-      "name": "I Want Your Sex",
-      "poster": "https://image.tmdb.org/t/p/w500/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
-      "background": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
-      "description": "Cuando el joven e ingenuo Elliot consigue un emocionante trabajo para Erika Tracy, una reconocida artista, ícono y provocadora, sus fantasías se hacen realidad cuando ella lo elige para convertirlo en su musa sexual. Pero Elliot pronto descubre que la situación lo supera, mientras Erika lo conduce por un viaje mucho más profundo de lo que jamás habría imaginado, adentrándolo en un mundo de sexo, obsesión, poder, traición y asesinato.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.935"
-    },
-    {
-      "id": "tt36841161",
-      "type": "movie",
-      "name": "La oveja Shaun: Misión calabaza",
-      "poster": "https://image.tmdb.org/t/p/w500/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg",
-      "background": "https://image.tmdb.org/t/p/original/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
-      "description": "En la víspera de Halloween en la granja Mossy Bottom, la emoción se convierte en consternación cuando el torpe granjero arruina el huerto de calabazas. Shaun intenta arreglarlo mediante experimentos científicos, pero las cosas se tuercen cuando aparece una bestia salvaje en el bosque.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.261"
-    },
-    {
-      "id": "tt35298123",
-      "type": "movie",
-      "name": "Adolescencia, sexo y muerte en campamento Miasma",
-      "poster": "https://image.tmdb.org/t/p/w500/8UTCpwvHxWPllCJ7YnaCbffmYyD.jpg",
-      "background": "https://image.tmdb.org/t/p/original/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
-      "description": "Tras años de secuelas cutres y un fandom en declive, la franquicia slasher 'Camp Miasma' es puesta en manos de una joven y entusiasta directora para que la resucite. Pero cuando visita a la estrella de la película original, una actriz que ahora vive recluida y envuelta en misterio, las dos caen en una espiral de sangre, deseo, miedo y delirio.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.134"
+      "imdbRating": "8.0"
     },
     {
       "id": "tt37304295",
@@ -258,7 +198,57 @@
       "background": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
       "description": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
       "releaseInfo": "2026",
-      "imdbRating": "7.14"
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt39399214",
+      "type": "movie",
+      "name": "Gungo y Los Juegos Cavernícolas",
+      "poster": "https://image.tmdb.org/t/p/w500/gv9Mmo1jhwtHfEoNKIUVy1EWzpg.jpg",
+      "background": "https://image.tmdb.org/t/p/original/upxQBHRpgUJx33d1iG6rpzg0M5S.jpg",
+      "description": "",
+      "releaseInfo": "2026",
+      "imdbRating": "8.955"
+    },
+    {
+      "id": "tt32332915",
+      "type": "movie",
+      "name": "I Want Your Sex",
+      "poster": "https://image.tmdb.org/t/p/w500/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
+      "background": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
+      "description": "Cuando el joven e ingenuo Elliot consigue un emocionante trabajo para Erika Tracy, una reconocida artista, ícono y provocadora, sus fantasías se hacen realidad cuando ella lo elige para convertirlo en su musa sexual. Pero Elliot pronto descubre que la situación lo supera, mientras Erika lo conduce por un viaje mucho más profundo de lo que jamás habría imaginado, adentrándolo en un mundo de sexo, obsesión, poder, traición y asesinato.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.95"
+    },
+    {
+      "id": "tt32329539",
+      "type": "movie",
+      "name": "Crawlers (Arácnidos)",
+      "poster": "https://image.tmdb.org/t/p/w500/lsSu0VlpdnQgNer3EYp81444awE.jpg",
+      "background": "https://image.tmdb.org/t/p/original/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
+      "description": "Cuando un hombre regresa de un viaje albergando sin saberlo una nueva raza de arácnidos, los habitantes de un bloque de apartamentos son puestos en cuarentena y abandonados a su suerte contra una plaga de arañas venenosas.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.143"
+    },
+    {
+      "id": "tt36841161",
+      "type": "movie",
+      "name": "La oveja Shaun: Misión calabaza",
+      "poster": "https://image.tmdb.org/t/p/w500/ajiSFBxo1h0MNbu7q9I5aSVHUgE.jpg",
+      "background": "https://image.tmdb.org/t/p/original/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
+      "description": "En la víspera de Halloween en la granja Mossy Bottom, la emoción se convierte en consternación cuando el torpe granjero arruina el huerto de calabazas. Shaun intenta arreglarlo mediante experimentos científicos, pero las cosas se tuercen cuando aparece una bestia salvaje en el bosque.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt35298123",
+      "type": "movie",
+      "name": "Adolescencia, sexo y muerte en campamento Miasma",
+      "poster": "https://image.tmdb.org/t/p/w500/8UTCpwvHxWPllCJ7YnaCbffmYyD.jpg",
+      "background": "https://image.tmdb.org/t/p/original/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
+      "description": "Tras años de secuelas cutres y un fandom en declive, la franquicia slasher 'Camp Miasma' es puesta en manos de una joven y entusiasta directora para que la resucite. Pero cuando visita a la estrella de la película original, una actriz que ahora vive recluida y envuelta en misterio, las dos caen en una espiral de sangre, deseo, miedo y delirio.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.133"
     },
     {
       "id": "tt39143902",
@@ -268,7 +258,7 @@
       "background": "https://image.tmdb.org/t/p/original/8stjEyaNvZrWAgLODiJoeBDmxza.jpg",
       "description": "Dos adolescentes en un pequeño pueblo rural son atormentados por una violenta entidad sobrenatural que adopta la forma de la persona que más desean.",
       "releaseInfo": "2026",
-      "imdbRating": "6.8"
+      "imdbRating": "6.827"
     },
     {
       "id": "tt27706593",
@@ -278,17 +268,7 @@
       "background": "https://image.tmdb.org/t/p/original/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
       "description": "En lo más profundo de los bosques de la Oklahoma rural, el carismático y musicalmente dotado Amziah King lidera una banda de inadaptados que tocan bluegrass mientras supervisa la principal operación de fabricación de miel del pueblo. Cuando la hija adoptiva de Amziah, Kateri, regresa inesperadamente, él trata de renovar su conexión y crear un negocio familiar. Pero el juego de la miel es despiadado, y los rivales de Amziah amenazan con destruir todo lo que ha construido.",
       "releaseInfo": "2026",
-      "imdbRating": "6.652"
-    },
-    {
-      "id": "tt35727399",
-      "type": "movie",
-      "name": "Ratones al ataque: Operación Navidad",
-      "poster": "https://image.tmdb.org/t/p/w500/tEpDFz33WclWa0c1rxLhqM2DNFE.jpg",
-      "background": "https://image.tmdb.org/t/p/original/eDPV9s2FzDPzy7ThjNQv7D7MijG.jpg",
-      "description": "Una familia acude a la casa abandonada de su tía para celebrar la Navidad en el campo, sin saber que una familia de ratones ya habita la casa, y no les interesan las visitas. Así que sólo queda una cosa por hacer: poner trampas, estar atentos y defenderse.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.9"
+      "imdbRating": "6.648"
     },
     {
       "id": "tt34374553",
@@ -311,14 +291,14 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt36491653",
+      "id": "tt35727399",
       "type": "movie",
-      "name": "Un simple accidente",
-      "poster": "https://image.tmdb.org/t/p/w500/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
-      "background": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
-      "description": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
-      "releaseInfo": "2025",
-      "imdbRating": "7.149"
+      "name": "Ratones al ataque: Operación Navidad",
+      "poster": "https://image.tmdb.org/t/p/w500/tEpDFz33WclWa0c1rxLhqM2DNFE.jpg",
+      "background": "https://image.tmdb.org/t/p/original/eDPV9s2FzDPzy7ThjNQv7D7MijG.jpg",
+      "description": "Una familia acude a la casa abandonada de su tía para celebrar la Navidad en el campo, sin saber que una familia de ratones ya habita la casa, y no les interesan las visitas. Así que sólo queda una cosa por hacer: poner trampas, estar atentos y defenderse.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.926"
     },
     {
       "id": "tt25399154",
@@ -331,6 +311,16 @@
       "imdbRating": "7.7"
     },
     {
+      "id": "tt36491653",
+      "type": "movie",
+      "name": "Un simple accidente",
+      "poster": "https://image.tmdb.org/t/p/w500/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
+      "background": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
+      "description": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
+      "releaseInfo": "2025",
+      "imdbRating": "7.148"
+    },
+    {
       "id": "tt32104007",
       "type": "movie",
       "name": "Washington. El origen de un líder",
@@ -338,7 +328,17 @@
       "background": "https://image.tmdb.org/t/p/original/mj3RFamNUleZB94zMWgGnJkQCAH.jpg",
       "description": "Antes de liderar una nación, George Washington era un joven soldado en un conflicto global. Con alianzas desmoronándose y la guerra acercándose, debe elegir en quién confiar y enfrentar al líder en que se está convirtiendo.",
       "releaseInfo": "2026",
-      "imdbRating": "7.7"
+      "imdbRating": "7.703"
+    },
+    {
+      "id": "tt0117883",
+      "type": "movie",
+      "name": "Tesis",
+      "poster": "https://image.tmdb.org/t/p/w500/lqIQE6VfShKU07cUX2J7OE6Y9aX.jpg",
+      "background": "https://image.tmdb.org/t/p/original/vqSnB2T6qgU3in8scPkAYqV7kBR.jpg",
+      "description": "Ángela, licenciada en ciencias de la información, prepara su tesis sobre la violencia audiovisual. Su director, Figueroa, se compromete a buscarle películas, mientras que un amigo, Chema, la invita a su casa a una sesión de cine gore y pornográfico. Figueroa descubre en la videoteca de la Facultad unas galerías con cientos de videocintas. Poco después muere en extrañas circunstancias. Ángela descubre el cadáver y se da cuenta de que ha sufrido un infarto mientras veía una cinta de vídeo. Ángela se hace con la cinta y hace un terrible descubrimiento: se trata de una snuff movie, una película ilegal en la que se filma al asesinato real de gente inocente. La joven comienza a sospechar que en la Facultad existe una red de tráfico de este tipo de películas. Pero, ¿quién es el responsable de ella?",
+      "releaseInfo": "1996",
+      "imdbRating": "7.492"
     },
     {
       "id": "tt36639956",
@@ -361,16 +361,6 @@
       "imdbRating": "6.908"
     },
     {
-      "id": "tt0117883",
-      "type": "movie",
-      "name": "Tesis",
-      "poster": "https://image.tmdb.org/t/p/w500/lqIQE6VfShKU07cUX2J7OE6Y9aX.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vqSnB2T6qgU3in8scPkAYqV7kBR.jpg",
-      "description": "Ángela, licenciada en ciencias de la información, prepara su tesis sobre la violencia audiovisual. Su director, Figueroa, se compromete a buscarle películas, mientras que un amigo, Chema, la invita a su casa a una sesión de cine gore y pornográfico. Figueroa descubre en la videoteca de la Facultad unas galerías con cientos de videocintas. Poco después muere en extrañas circunstancias. Ángela descubre el cadáver y se da cuenta de que ha sufrido un infarto mientras veía una cinta de vídeo. Ángela se hace con la cinta y hace un terrible descubrimiento: se trata de una snuff movie, una película ilegal en la que se filma al asesinato real de gente inocente. La joven comienza a sospechar que en la Facultad existe una red de tráfico de este tipo de películas. Pero, ¿quién es el responsable de ella?",
-      "releaseInfo": "1996",
-      "imdbRating": "7.5"
-    },
-    {
       "id": "tt27192640",
       "type": "movie",
       "name": "Tren",
@@ -381,14 +371,14 @@
       "imdbRating": "0.0"
     },
     {
-      "id": "tt27802226",
+      "id": "tt40564737",
       "type": "movie",
-      "name": "Noche y día, de Virginia Woolf",
-      "poster": "https://image.tmdb.org/t/p/w500/f66LddXl1UajRnWnQ7M5M3mciEH.jpg",
-      "background": "https://image.tmdb.org/t/p/original/1whoQ0wcc0GE7a5cSNG6CEhGMYu.jpg",
-      "description": "En el Londres de 1910, Katharine Hilbery  hace todo lo posible por evitar el amor y el matrimonio. Su rechazo se acentúa especialmente ante William, un viejo amigo de la familia que sus padres han elegido como candidato para ella. Frente a esa expectativa, la joven mantiene un marcado interés por las investigaciones científicas y una profunda pasión por la astronomía. Sin embargo, la situación da un giro decisivo cuando su padre, el señor Hilbery, la descubre asistiendo a una conferencia de astronomía exclusiva para hombres. Tras sorprenderla allí, la obliga a abandonar sus investigaciones científicas y a aceptar la propuesta de matrimonio de William. En medio de esa imposición familiar, Katharine conoce a Mary, una sufragista de espíritu libre. Será precisamente Mary quien la anime a dar un paso adelante, solicitar el ingreso en Cambridge y seguir persiguiendo su pasión por la astronomía.",
+      "name": "George Michael: The Faith Tour",
+      "poster": "https://image.tmdb.org/t/p/w500/eUGdToeZasqb8FRbTgezietxfW2.jpg",
+      "background": "https://image.tmdb.org/t/p/original/7jPnBTbEB18yOoQcZm3ubPhn8Fd.jpg",
+      "description": "",
       "releaseInfo": "2026",
-      "imdbRating": "6.3"
+      "imdbRating": "8.5"
     }
   ]
 }
