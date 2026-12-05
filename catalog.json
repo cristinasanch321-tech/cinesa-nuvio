@@ -18,7 +18,7 @@
       "background": "https://image.tmdb.org/t/p/original/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "description": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
       "releaseInfo": "2026",
-      "imdbRating": "8.413"
+      "imdbRating": "8.422"
     },
     {
       "id": "tt38077943",
@@ -28,7 +28,7 @@
       "background": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "description": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
       "releaseInfo": "2026",
-      "imdbRating": "6.453"
+      "imdbRating": "6.494"
     },
     {
       "id": "tt27369017",
@@ -38,27 +38,7 @@
       "background": "https://image.tmdb.org/t/p/original/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
       "description": "Los refuerzos se han desviado para combatir los incendios forestales y se han cortado todas las comunicaciones. El jefe del puesto policial de Hope, Bum-seok, y la agente Sung-ae luchan por defender un pueblo de ancianos, mientras que en las montañas, Sung-ki y los lugareños que se han lanzado a la búsqueda de la bestia se ven, por el contrario, acosados por ella. Lo que comienza como ignorancia siembra la semilla del desastre, que se intensifica a través del conflicto humano hasta convertirse en una tragedia de proporciones cósmicas.",
       "releaseInfo": "2026",
-      "imdbRating": "6.915"
-    },
-    {
-      "id": "tt29611136",
-      "type": "movie",
-      "name": "Wicker",
-      "poster": "https://image.tmdb.org/t/p/w500/ewPz6uvKrbKlQrLRi1r9NTZQLzN.jpg",
-      "background": "https://image.tmdb.org/t/p/original/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "description": "Una pescadora vive en la periferia de un pueblo costero; es soltera, apestosa y objeto de burlas constantes. Un día, harta de sus estirados y estrechos vecinos, encarga un marido de mimbre para ella.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.504"
-    },
-    {
-      "id": "tt34966140",
-      "type": "movie",
-      "name": "Ahora los suegros son ellos",
-      "poster": "https://image.tmdb.org/t/p/w500/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-      "background": "https://image.tmdb.org/t/p/original/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
-      "description": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2"
+      "imdbRating": "6.926"
     },
     {
       "id": "tt27988879",
@@ -68,17 +48,17 @@
       "background": "https://image.tmdb.org/t/p/original/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
       "description": "Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores.",
       "releaseInfo": "2026",
-      "imdbRating": "7.4"
+      "imdbRating": "7.451"
     },
     {
-      "id": "tt34384661",
+      "id": "tt34966140",
       "type": "movie",
-      "name": "Godzilla Minus Zero",
-      "poster": "https://image.tmdb.org/t/p/w500/2B7ZSUutCgwUAE5U0X7WlD8yiun.jpg",
-      "background": "https://image.tmdb.org/t/p/original/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
-      "description": "La guerra dejó a Japón en la ruina, y Godzilla lo sumió en una situación aún peor. Han pasado dos años desde entonces, y el país ha librado una lucha ardua por recuperarse y finalmente retomar su vida cotidiana. Justo cuando la humanidad lograba aferrarse a una paz duramente conquistada, una nueva amenaza irrumpe, aplastando la esperanza en un instante.",
+      "name": "Ahora los suegros son ellos",
+      "poster": "https://image.tmdb.org/t/p/w500/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
+      "background": "https://image.tmdb.org/t/p/original/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "description": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
       "releaseInfo": "2026",
-      "imdbRating": "7.6"
+      "imdbRating": "7.165"
     },
     {
       "id": "tt32432428",
@@ -88,7 +68,27 @@
       "background": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
       "description": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
       "releaseInfo": "2026",
-      "imdbRating": "6.633"
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt29611136",
+      "type": "movie",
+      "name": "Wicker",
+      "poster": "https://image.tmdb.org/t/p/w500/ewPz6uvKrbKlQrLRi1r9NTZQLzN.jpg",
+      "background": "https://image.tmdb.org/t/p/original/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "description": "Una pescadora vive en la periferia de un pueblo costero; es soltera, apestosa y objeto de burlas constantes. Un día, harta de sus estirados y estrechos vecinos, encarga un marido de mimbre para ella.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.585"
+    },
+    {
+      "id": "tt34384661",
+      "type": "movie",
+      "name": "Godzilla Minus Zero",
+      "poster": "https://image.tmdb.org/t/p/w500/2B7ZSUutCgwUAE5U0X7WlD8yiun.jpg",
+      "background": "https://image.tmdb.org/t/p/original/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+      "description": "La guerra dejó a Japón en la ruina, y Godzilla lo sumió en una situación aún peor. Han pasado dos años desde entonces, y el país ha librado una lucha ardua por recuperarse y finalmente retomar su vida cotidiana. Justo cuando la humanidad lograba aferrarse a una paz duramente conquistada, una nueva amenaza irrumpe, aplastando la esperanza en un instante.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.635"
     },
     {
       "id": "tt38773219",
@@ -98,27 +98,7 @@
       "background": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
       "description": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
       "releaseInfo": "2026",
-      "imdbRating": "7.522"
-    },
-    {
-      "id": "tt37281055",
-      "type": "movie",
-      "name": "Buddy",
-      "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg",
-      "description": "Un mágico unicornio naranja que canta retiene a su elenco como rehén en una dimensión surrealista de programa de televisión, mientras se vuelve cada vez más demente.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.695"
-    },
-    {
-      "id": "tt36823912",
-      "type": "movie",
-      "name": "El niño",
-      "poster": "https://image.tmdb.org/t/p/w500/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
-      "background": "https://image.tmdb.org/t/p/original/kkierrbus8z4QpsexmSg8QSKqak.jpg",
-      "description": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9"
+      "imdbRating": "7.49"
     },
     {
       "id": "tt2321555",
@@ -128,7 +108,27 @@
       "background": "https://image.tmdb.org/t/p/original/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
       "description": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
       "releaseInfo": "2026",
-      "imdbRating": "7.425"
+      "imdbRating": "7.415"
+    },
+    {
+      "id": "tt37281055",
+      "type": "movie",
+      "name": "Buddy",
+      "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg",
+      "description": "Un mágico unicornio naranja que canta retiene a su elenco como rehén en una dimensión surrealista de programa de televisión, mientras se vuelve cada vez más demente.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.68"
+    },
+    {
+      "id": "tt36823912",
+      "type": "movie",
+      "name": "El niño",
+      "poster": "https://image.tmdb.org/t/p/w500/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
+      "background": "https://image.tmdb.org/t/p/original/kkierrbus8z4QpsexmSg8QSKqak.jpg",
+      "description": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.738"
     },
     {
       "id": "tt15799564",
@@ -138,7 +138,7 @@
       "background": "https://image.tmdb.org/t/p/original/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
       "description": "Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris y Lee son enviados desde Santiago a la Isla de Pascua por su jefa de la oficina, MJ. Entre las emblemáticas estatuas de la isla, y mientras los veteranos compañeros lidian con sus oscuros pasados ​​y conspiraciones actuales, el nuevo vínculo que Chris establece con un par de estudiantes rebeldes amenaza con desbaratar el viaje de todos a este remoto paraíso.",
       "releaseInfo": "2026",
-      "imdbRating": "7.908"
+      "imdbRating": "7.912"
     },
     {
       "id": "tt35866986",
@@ -148,7 +148,7 @@
       "background": "https://image.tmdb.org/t/p/original/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
       "description": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
       "releaseInfo": "2026",
-      "imdbRating": "6.589"
+      "imdbRating": "6.594"
     },
     {
       "id": "tt38058097",
@@ -158,7 +158,7 @@
       "background": "https://image.tmdb.org/t/p/original/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg",
       "description": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
       "releaseInfo": "2026",
-      "imdbRating": "7.9"
+      "imdbRating": "8.022"
     },
     {
       "id": "tt0087182",
@@ -168,7 +168,7 @@
       "background": "https://image.tmdb.org/t/p/original/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
       "description": "Por orden imperial la familia Atreides deberá hacerse cargo de la explotación del desértico planeta de Arrakis, conocido también como Dune, el único planeta donde se encuentra 'la especia', una potente droga que, además, es necesaria para los vuelos espaciales.",
       "releaseInfo": "1985",
-      "imdbRating": "6.2"
+      "imdbRating": "6.198"
     },
     {
       "id": "tt32268691",
@@ -178,7 +178,17 @@
       "background": "https://image.tmdb.org/t/p/original/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
       "description": "Una francotiradora del ejército utiliza sus habilidades para proteger a su hija de un escuadrón de máquinas asesinas que escapó de una base militar secreta, mientras unos mercenarios intentan contenerla.",
       "releaseInfo": "2026",
-      "imdbRating": "5.735"
+      "imdbRating": "5.7"
+    },
+    {
+      "id": "tt37304295",
+      "type": "movie",
+      "name": "Fatherland",
+      "poster": "https://image.tmdb.org/t/p/w500/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
+      "background": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+      "description": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0"
     },
     {
       "id": "tt14523706",
@@ -191,44 +201,14 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt37304295",
+      "id": "tt10794054",
       "type": "movie",
-      "name": "Fatherland",
-      "poster": "https://image.tmdb.org/t/p/w500/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
-      "background": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
-      "description": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
+      "name": "Oro sin ley",
+      "poster": "https://image.tmdb.org/t/p/w500/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
+      "background": "https://image.tmdb.org/t/p/original/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
+      "description": "Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
       "releaseInfo": "2026",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt39399214",
-      "type": "movie",
-      "name": "Gungo y Los Juegos Cavernícolas",
-      "poster": "https://image.tmdb.org/t/p/w500/gv9Mmo1jhwtHfEoNKIUVy1EWzpg.jpg",
-      "background": "https://image.tmdb.org/t/p/original/upxQBHRpgUJx33d1iG6rpzg0M5S.jpg",
-      "description": "",
-      "releaseInfo": "2026",
-      "imdbRating": "8.955"
-    },
-    {
-      "id": "tt32332915",
-      "type": "movie",
-      "name": "I Want Your Sex",
-      "poster": "https://image.tmdb.org/t/p/w500/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
-      "background": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
-      "description": "Cuando el joven e ingenuo Elliot consigue un emocionante trabajo para Erika Tracy, una reconocida artista, ícono y provocadora, sus fantasías se hacen realidad cuando ella lo elige para convertirlo en su musa sexual. Pero Elliot pronto descubre que la situación lo supera, mientras Erika lo conduce por un viaje mucho más profundo de lo que jamás habría imaginado, adentrándolo en un mundo de sexo, obsesión, poder, traición y asesinato.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.95"
-    },
-    {
-      "id": "tt32329539",
-      "type": "movie",
-      "name": "Crawlers (Arácnidos)",
-      "poster": "https://image.tmdb.org/t/p/w500/lsSu0VlpdnQgNer3EYp81444awE.jpg",
-      "background": "https://image.tmdb.org/t/p/original/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
-      "description": "Cuando un hombre regresa de un viaje albergando sin saberlo una nueva raza de arácnidos, los habitantes de un bloque de apartamentos son puestos en cuarentena y abandonados a su suerte contra una plaga de arañas venenosas.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.143"
+      "imdbRating": "7.042"
     },
     {
       "id": "tt36841161",
@@ -241,6 +221,16 @@
       "imdbRating": "7.2"
     },
     {
+      "id": "tt32332915",
+      "type": "movie",
+      "name": "I Want Your Sex",
+      "poster": "https://image.tmdb.org/t/p/w500/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
+      "background": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
+      "description": "Cuando el joven e ingenuo Elliot consigue un emocionante trabajo para Erika Tracy, una reconocida artista, ícono y provocadora, sus fantasías se hacen realidad cuando ella lo elige para convertirlo en su musa sexual. Pero Elliot pronto descubre que la situación lo supera, mientras Erika lo conduce por un viaje mucho más profundo de lo que jamás habría imaginado, adentrándolo en un mundo de sexo, obsesión, poder, traición y asesinato.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0"
+    },
+    {
       "id": "tt35298123",
       "type": "movie",
       "name": "Adolescencia, sexo y muerte en campamento Miasma",
@@ -248,7 +238,7 @@
       "background": "https://image.tmdb.org/t/p/original/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
       "description": "Tras años de secuelas cutres y un fandom en declive, la franquicia slasher 'Camp Miasma' es puesta en manos de una joven y entusiasta directora para que la resucite. Pero cuando visita a la estrella de la película original, una actriz que ahora vive recluida y envuelta en misterio, las dos caen en una espiral de sangre, deseo, miedo y delirio.",
       "releaseInfo": "2026",
-      "imdbRating": "6.133"
+      "imdbRating": "6.136"
     },
     {
       "id": "tt39143902",
@@ -258,7 +248,27 @@
       "background": "https://image.tmdb.org/t/p/original/8stjEyaNvZrWAgLODiJoeBDmxza.jpg",
       "description": "Dos adolescentes en un pequeño pueblo rural son atormentados por una violenta entidad sobrenatural que adopta la forma de la persona que más desean.",
       "releaseInfo": "2026",
-      "imdbRating": "6.827"
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt32329539",
+      "type": "movie",
+      "name": "Crawlers (Arácnidos)",
+      "poster": "https://image.tmdb.org/t/p/w500/lsSu0VlpdnQgNer3EYp81444awE.jpg",
+      "background": "https://image.tmdb.org/t/p/original/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
+      "description": "Cuando un hombre regresa de un viaje albergando sin saberlo una nueva raza de arácnidos, los habitantes de un bloque de apartamentos son puestos en cuarentena y abandonados a su suerte contra una plaga de arañas venenosas.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.139"
+    },
+    {
+      "id": "tt39399214",
+      "type": "movie",
+      "name": "Gungo y Los Juegos Cavernícolas",
+      "poster": "https://image.tmdb.org/t/p/w500/gv9Mmo1jhwtHfEoNKIUVy1EWzpg.jpg",
+      "background": "https://image.tmdb.org/t/p/original/upxQBHRpgUJx33d1iG6rpzg0M5S.jpg",
+      "description": "",
+      "releaseInfo": "2026",
+      "imdbRating": "8.955"
     },
     {
       "id": "tt27706593",
@@ -291,6 +301,16 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt36491653",
+      "type": "movie",
+      "name": "Un simple accidente",
+      "poster": "https://image.tmdb.org/t/p/w500/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
+      "background": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
+      "description": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
+      "releaseInfo": "2025",
+      "imdbRating": "7.148"
+    },
+    {
       "id": "tt35727399",
       "type": "movie",
       "name": "Ratones al ataque: Operación Navidad",
@@ -298,7 +318,7 @@
       "background": "https://image.tmdb.org/t/p/original/eDPV9s2FzDPzy7ThjNQv7D7MijG.jpg",
       "description": "Una familia acude a la casa abandonada de su tía para celebrar la Navidad en el campo, sin saber que una familia de ratones ya habita la casa, y no les interesan las visitas. Así que sólo queda una cosa por hacer: poner trampas, estar atentos y defenderse.",
       "releaseInfo": "2026",
-      "imdbRating": "6.926"
+      "imdbRating": "6.9"
     },
     {
       "id": "tt25399154",
@@ -309,16 +329,6 @@
       "description": "En medio de la agitación de la Guerra de los Treinta Años, un misterioso soldado aparece en una apartada aldea protestante afirmando ser el heredero de una mansión abandonada hace mucho tiempo. Su búsqueda de reconocimiento y aceptación se ve complicada por un secreto: ha llegado a la aldea bajo una identidad y un nombre falsos, y fingiendo pertenecer a otro género. Sin embargo, Rose —que es el verdadero nombre del soldado— no se detendrá ante nada para lograr sus objetivos.",
       "releaseInfo": "2026",
       "imdbRating": "7.7"
-    },
-    {
-      "id": "tt36491653",
-      "type": "movie",
-      "name": "Un simple accidente",
-      "poster": "https://image.tmdb.org/t/p/w500/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
-      "background": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
-      "description": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
-      "releaseInfo": "2025",
-      "imdbRating": "7.148"
     },
     {
       "id": "tt32104007",
@@ -341,14 +351,14 @@
       "imdbRating": "7.492"
     },
     {
-      "id": "tt36639956",
+      "id": "tt50828736",
       "type": "movie",
-      "name": "Chico de hierro",
-      "poster": "https://image.tmdb.org/t/p/w500/u1pOihB5pQVKDltJI4SponBvbd0.jpg",
-      "background": "https://image.tmdb.org/t/p/original/15xJ819H4W6bBt5buS9wHJ86HTp.jpg",
-      "description": "En la Francia rural, Christophe (10 años) intenta estar a la altura de su padre, un hombre rígido y distante, en la granja familiar. Sin embargo, el niño empieza a inclinarse y a desplomarse sin previo aviso: en el tractor, en la escuela, durante la cena... Un médico encuentra la solución: Christophe debe llevar un corsé de hierro para mantenerse erguido. Obligado a reinventar su vida lejos de la granja, Christophe descubre una nueva pasión por la música, conoce a una nueva amiga y la sigue en sus primeras travesuras. Pero ¿acaso servirá todo esto para corregir lo que está desequilibrado?",
+      "name": "Las cinco calaveras",
+      "poster": "https://image.tmdb.org/t/p/w500/vOSHLHxyS3znDuCJ33zV1ddfXRz.jpg",
+      "background": "https://image.tmdb.org/t/p/original/v983ulb1N7whpdheCLBPDmXkltD.jpg",
+      "description": "Gira en torno a cinco meigas quemadas en la hoguera cuyos espíritus, a través de las calaveras, leen el corazón de quienes se acercan y exigen que las parejas se besen ante ellas para comprobar la verdad de su amor.",
       "releaseInfo": "2026",
-      "imdbRating": "8.156"
+      "imdbRating": "3.0"
     },
     {
       "id": "tt35518109",
@@ -358,27 +368,27 @@
       "background": "https://image.tmdb.org/t/p/original/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
       "description": "",
       "releaseInfo": "2026",
-      "imdbRating": "6.908"
+      "imdbRating": "6.933"
+    },
+    {
+      "id": "tt36639956",
+      "type": "movie",
+      "name": "Chico de hierro",
+      "poster": "https://image.tmdb.org/t/p/w500/u1pOihB5pQVKDltJI4SponBvbd0.jpg",
+      "background": "https://image.tmdb.org/t/p/original/15xJ819H4W6bBt5buS9wHJ86HTp.jpg",
+      "description": "En la Francia rural, Christophe (10 años) intenta estar a la altura de su padre, un hombre rígido y distante, en la granja familiar. Sin embargo, el niño empieza a inclinarse y a desplomarse sin previo aviso: en el tractor, en la escuela, durante la cena... Un médico encuentra la solución: Christophe debe llevar un corsé de hierro para mantenerse erguido. Obligado a reinventar su vida lejos de la granja, Christophe descubre una nueva pasión por la música, conoce a una nueva amiga y la sigue en sus primeras travesuras. Pero ¿acaso servirá todo esto para corregir lo que está desequilibrado?",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2"
     },
     {
       "id": "tt27192640",
       "type": "movie",
       "name": "Tren",
       "poster": "https://image.tmdb.org/t/p/w500/3u6yleXoPaqpzmje3dqnCktzt5C.jpg",
-      "background": "https://image.tmdb.org/t/p/original/fUoV7p1nzoajpGFsEMRfAPD4T8.jpg",
+      "background": "https://image.tmdb.org/t/p/original/3M8cVJvCmOgJLxmR9uuuDbCcnmo.jpg",
       "description": "",
       "releaseInfo": "2026",
-      "imdbRating": "0.0"
-    },
-    {
-      "id": "tt40564737",
-      "type": "movie",
-      "name": "George Michael: The Faith Tour",
-      "poster": "https://image.tmdb.org/t/p/w500/eUGdToeZasqb8FRbTgezietxfW2.jpg",
-      "background": "https://image.tmdb.org/t/p/original/7jPnBTbEB18yOoQcZm3ubPhn8Fd.jpg",
-      "description": "",
-      "releaseInfo": "2026",
-      "imdbRating": "8.5"
+      "imdbRating": "8.0"
     }
   ]
 }
