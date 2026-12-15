@@ -8,17 +8,17 @@
       "background": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "description": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
       "releaseInfo": "2026",
-      "imdbRating": "7.6"
+      "imdbRating": "7.601"
     },
     {
       "id": "tt35866986",
       "type": "movie",
       "name": "Cómo robar un banco",
       "poster": "https://image.tmdb.org/t/p/w500/eeYxteqkQ06xL4Bx1uMttC1q317.jpg",
-      "background": "https://image.tmdb.org/t/p/original/xghtLO90cQPybH85aw1C3bZ2P3.jpg",
+      "background": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
       "description": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
       "releaseInfo": "2026",
-      "imdbRating": "6.567"
+      "imdbRating": "6.636"
     },
     {
       "id": "tt45368240",
@@ -38,7 +38,7 @@
       "background": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "description": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
       "releaseInfo": "2026",
-      "imdbRating": "6.411"
+      "imdbRating": "6.4"
     },
     {
       "id": "tt27988879",
@@ -48,7 +48,7 @@
       "background": "https://image.tmdb.org/t/p/original/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
       "description": "Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores.",
       "releaseInfo": "2026",
-      "imdbRating": "7.37"
+      "imdbRating": "7.362"
     },
     {
       "id": "tt34384661",
@@ -58,7 +58,7 @@
       "background": "https://image.tmdb.org/t/p/original/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
       "description": "La guerra dejó a Japón en la ruina, y Godzilla lo sumió en una situación aún peor. Han pasado dos años desde entonces, y el país ha librado una lucha ardua por recuperarse y finalmente retomar su vida cotidiana. Justo cuando la humanidad lograba aferrarse a una paz duramente conquistada, una nueva amenaza irrumpe, aplastando la esperanza en un instante.",
       "releaseInfo": "2026",
-      "imdbRating": "7.607"
+      "imdbRating": "7.605"
     },
     {
       "id": "tt38773219",
@@ -68,17 +68,7 @@
       "background": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
       "description": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
       "releaseInfo": "2026",
-      "imdbRating": "7.508"
-    },
-    {
-      "id": "tt32432428",
-      "type": "movie",
-      "name": "Noche de paz 2",
-      "poster": "https://image.tmdb.org/t/p/w500/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
-      "background": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-      "description": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.806"
+      "imdbRating": "7.497"
     },
     {
       "id": "tt34966140",
@@ -88,6 +78,26 @@
       "background": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
       "description": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
       "releaseInfo": "2026",
+      "imdbRating": "6.981"
+    },
+    {
+      "id": "tt32432428",
+      "type": "movie",
+      "name": "Noche de paz 2",
+      "poster": "https://image.tmdb.org/t/p/w500/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+      "background": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+      "description": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.805"
+    },
+    {
+      "id": "tt35518109",
+      "type": "movie",
+      "name": "Los miserables",
+      "poster": "https://image.tmdb.org/t/p/w500/jwRMUI6rGjAwkXHEqBlSnViT6gG.jpg",
+      "background": "https://image.tmdb.org/t/p/original/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
+      "description": "",
+      "releaseInfo": "2026",
       "imdbRating": "7.0"
     },
     {
@@ -95,10 +105,10 @@
       "type": "movie",
       "name": "Club Kid",
       "poster": "https://image.tmdb.org/t/p/w500/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
-      "background": "https://image.tmdb.org/t/p/original/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
+      "background": "https://image.tmdb.org/t/p/original/megaft44gjiiDm7KD074VsjXY4Q.jpg",
       "description": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
       "releaseInfo": "2026",
-      "imdbRating": "7.92"
+      "imdbRating": "7.9"
     },
     {
       "id": "tt2321555",
@@ -111,16 +121,6 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt35518109",
-      "type": "movie",
-      "name": "Los miserables",
-      "poster": "https://image.tmdb.org/t/p/w500/jwRMUI6rGjAwkXHEqBlSnViT6gG.jpg",
-      "background": "https://image.tmdb.org/t/p/original/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
-      "description": "",
-      "releaseInfo": "2026",
-      "imdbRating": "7.016"
-    },
-    {
       "id": "tt15799564",
       "type": "movie",
       "name": "Wild Horse Nine",
@@ -128,17 +128,7 @@
       "background": "https://image.tmdb.org/t/p/original/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
       "description": "Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris y Lee son enviados desde Santiago a la Isla de Pascua por su jefa de la oficina, MJ. Entre las emblemáticas estatuas de la isla, y mientras los veteranos compañeros lidian con sus oscuros pasados ​​y conspiraciones actuales, el nuevo vínculo que Chris establece con un par de estudiantes rebeldes amenaza con desbaratar el viaje de todos a este remoto paraíso.",
       "releaseInfo": "2026",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt37281055",
-      "type": "movie",
-      "name": "Buddy",
-      "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
-      "background": "https://image.tmdb.org/t/p/original/uBkXwmrivl2A3hI5ovLkB2tCmnk.jpg",
-      "description": "Un mágico unicornio naranja que canta retiene a su elenco como rehén en una dimensión surrealista de programa de televisión, mientras se vuelve cada vez más demente.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.684"
+      "imdbRating": "7.918"
     },
     {
       "id": "tt0087182",
@@ -148,7 +138,17 @@
       "background": "https://image.tmdb.org/t/p/original/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
       "description": "Por orden imperial la familia Atreides deberá hacerse cargo de la explotación del desértico planeta de Arrakis, conocido también como Dune, el único planeta donde se encuentra 'la especia', una potente droga que, además, es necesaria para los vuelos espaciales.",
       "releaseInfo": "1985",
-      "imdbRating": "6.2"
+      "imdbRating": "6.202"
+    },
+    {
+      "id": "tt37281055",
+      "type": "movie",
+      "name": "Buddy",
+      "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+      "background": "https://image.tmdb.org/t/p/original/uBkXwmrivl2A3hI5ovLkB2tCmnk.jpg",
+      "description": "Un mágico unicornio naranja que canta retiene a su elenco como rehén en una dimensión surrealista de programa de televisión, mientras se vuelve cada vez más demente.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.665"
     },
     {
       "id": "tt37304295",
@@ -158,7 +158,7 @@
       "background": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
       "description": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
       "releaseInfo": "2026",
-      "imdbRating": "7.0"
+      "imdbRating": "7.017"
     },
     {
       "id": "tt35298123",
@@ -178,7 +178,7 @@
       "background": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
       "description": "Cuando el joven e ingenuo Elliot consigue un emocionante trabajo para Erika Tracy, una reconocida artista, ícono y provocadora, sus fantasías se hacen realidad cuando ella lo elige para convertirlo en su musa sexual. Pero Elliot pronto descubre que la situación lo supera, mientras Erika lo conduce por un viaje mucho más profundo de lo que jamás habría imaginado, adentrándolo en un mundo de sexo, obsesión, poder, traición y asesinato.",
       "releaseInfo": "2026",
-      "imdbRating": "5.874"
+      "imdbRating": "5.9"
     },
     {
       "id": "tt14523706",
@@ -188,17 +188,7 @@
       "background": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg",
       "description": "Akemi Homura, que se convirtió en un demonio por su devoción a Madoka Kaname. En un mundo recién creado, las chicas mágicas vuelven a aparecer. Los engranajes del mundo de Puella Magi Madoka Magica comienzan a girar lentamente de nuevo.",
       "releaseInfo": "2026",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt10794054",
-      "type": "movie",
-      "name": "Oro sin ley",
-      "poster": "https://image.tmdb.org/t/p/w500/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
-      "background": "https://image.tmdb.org/t/p/original/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
-      "description": "Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
-      "releaseInfo": "2026",
-      "imdbRating": "6.988"
+      "imdbRating": "7.7"
     },
     {
       "id": "tt36823912",
@@ -221,6 +211,16 @@
       "imdbRating": "3.0"
     },
     {
+      "id": "tt10794054",
+      "type": "movie",
+      "name": "Oro sin ley",
+      "poster": "https://image.tmdb.org/t/p/w500/hTT42eBEiYcpgRormrS8re82Nt9.jpg",
+      "background": "https://image.tmdb.org/t/p/original/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
+      "description": "Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
+      "releaseInfo": "2026",
+      "imdbRating": "6.988"
+    },
+    {
       "id": "tt32329539",
       "type": "movie",
       "name": "Crawlers (Arácnidos)",
@@ -228,17 +228,7 @@
       "background": "https://image.tmdb.org/t/p/original/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
       "description": "Cuando un hombre regresa de un viaje albergando sin saberlo una nueva raza de arácnidos, los habitantes de un bloque de apartamentos son puestos en cuarentena y abandonados a su suerte contra una plaga de arañas venenosas.",
       "releaseInfo": "2026",
-      "imdbRating": "6.136"
-    },
-    {
-      "id": "tt36491653",
-      "type": "movie",
-      "name": "Un simple accidente",
-      "poster": "https://image.tmdb.org/t/p/w500/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
-      "background": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
-      "description": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
-      "releaseInfo": "2025",
-      "imdbRating": "7.151"
+      "imdbRating": "6.12"
     },
     {
       "id": "tt34374553",
@@ -249,6 +239,16 @@
       "description": "En 1858, la misteriosa institutriz Winifred Notty llega a Ensor House para educar a los hijos de la familia. Su disciplina extrema y su inquietante presencia despiertan sospechas, mientras los empleados de la mansión comienzan a desaparecer sin dejar rastro. Los dueños pronto descubren que tras su apariencia impecable se esconden secretos perturbadores.",
       "releaseInfo": "2026",
       "imdbRating": "6.389"
+    },
+    {
+      "id": "tt36491653",
+      "type": "movie",
+      "name": "Un simple accidente",
+      "poster": "https://image.tmdb.org/t/p/w500/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
+      "background": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
+      "description": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
+      "releaseInfo": "2025",
+      "imdbRating": "7.152"
     },
     {
       "id": "tt27706593",
@@ -268,7 +268,7 @@
       "background": "https://image.tmdb.org/t/p/original/eDPV9s2FzDPzy7ThjNQv7D7MijG.jpg",
       "description": "Una familia acude a la casa abandonada de su tía para celebrar la Navidad en el campo, sin saber que una familia de ratones ya habita la casa, y no les interesan las visitas. Así que sólo queda una cosa por hacer: poner trampas, estar atentos y defenderse.",
       "releaseInfo": "2026",
-      "imdbRating": "7.067"
+      "imdbRating": "7.1"
     },
     {
       "id": "tt25399154",
@@ -281,16 +281,6 @@
       "imdbRating": "7.66"
     },
     {
-      "id": "tt27192640",
-      "type": "movie",
-      "name": "Tren",
-      "poster": "https://image.tmdb.org/t/p/w500/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
-      "background": "https://image.tmdb.org/t/p/original/fUoV7p1nzoajpGFsEMRfAPD4T8.jpg",
-      "description": "",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt32104007",
       "type": "movie",
       "name": "Washington. El origen de un líder",
@@ -301,6 +291,16 @@
       "imdbRating": "7.675"
     },
     {
+      "id": "tt27192640",
+      "type": "movie",
+      "name": "Tren",
+      "poster": "https://image.tmdb.org/t/p/w500/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
+      "background": "https://image.tmdb.org/t/p/original/fUoV7p1nzoajpGFsEMRfAPD4T8.jpg",
+      "description": "",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt36639956",
       "type": "movie",
       "name": "Chico de hierro",
@@ -308,7 +308,7 @@
       "background": "https://image.tmdb.org/t/p/original/15xJ819H4W6bBt5buS9wHJ86HTp.jpg",
       "description": "En la Francia rural, Christophe (10 años) intenta estar a la altura de su padre, un hombre rígido y distante, en la granja familiar. Sin embargo, el niño empieza a inclinarse y a desplomarse sin previo aviso: en el tractor, en la escuela, durante la cena... Un médico encuentra la solución: Christophe debe llevar un corsé de hierro para mantenerse erguido. Obligado a reinventar su vida lejos de la granja, Christophe descubre una nueva pasión por la música, conoce a una nueva amiga y la sigue en sus primeras travesuras. Pero ¿acaso servirá todo esto para corregir lo que está desequilibrado?",
       "releaseInfo": "2026",
-      "imdbRating": "8.147"
+      "imdbRating": "8.116"
     },
     {
       "id": "tt40564737",
@@ -331,6 +331,16 @@
       "imdbRating": "6.412"
     },
     {
+      "id": "tt0117883",
+      "type": "movie",
+      "name": "Tesis",
+      "poster": "https://image.tmdb.org/t/p/w500/lqIQE6VfShKU07cUX2J7OE6Y9aX.jpg",
+      "background": "https://image.tmdb.org/t/p/original/vqSnB2T6qgU3in8scPkAYqV7kBR.jpg",
+      "description": "Ángela, licenciada en ciencias de la información, prepara su tesis sobre la violencia audiovisual. Su director, Figueroa, se compromete a buscarle películas, mientras que un amigo, Chema, la invita a su casa a una sesión de cine gore y pornográfico. Figueroa descubre en la videoteca de la Facultad unas galerías con cientos de videocintas. Poco después muere en extrañas circunstancias. Ángela descubre el cadáver y se da cuenta de que ha sufrido un infarto mientras veía una cinta de vídeo. Ángela se hace con la cinta y hace un terrible descubrimiento: se trata de una snuff movie, una película ilegal en la que se filma al asesinato real de gente inocente. La joven comienza a sospechar que en la Facultad existe una red de tráfico de este tipo de películas. Pero, ¿quién es el responsable de ella?",
+      "releaseInfo": "1996",
+      "imdbRating": "7.494"
+    },
+    {
       "id": "tt34347792",
       "type": "movie",
       "name": "Todo el mundo quiere a Bill Evans",
@@ -339,26 +349,6 @@
       "description": "Junio de 1961, Nueva York. El legendario pianista de jazz Bill Evans ha encontrado su propia voz y ha formado el trío perfecto junto al contrabajista Scott LaFaro, su alma gemela musical. Una residencia en el Village Vanguard culmina con la grabación en directo, en un solo día, de dos de los mejores discos de jazz de todos los tiempos. Días después, LaFaro muere trágicamente en un accidente de tráfico. Paralizado por el dolor, Evans deja de tocar por primera vez desde su infancia. Esta es la historia de lo que sucedió poco después para una de las figuras más influyentes y con más talento de la música del siglo XX.",
       "releaseInfo": "2026",
       "imdbRating": "6.333"
-    },
-    {
-      "id": "tt0117883",
-      "type": "movie",
-      "name": "Tesis",
-      "poster": "https://image.tmdb.org/t/p/w500/lqIQE6VfShKU07cUX2J7OE6Y9aX.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vqSnB2T6qgU3in8scPkAYqV7kBR.jpg",
-      "description": "Ángela, licenciada en ciencias de la información, prepara su tesis sobre la violencia audiovisual. Su director, Figueroa, se compromete a buscarle películas, mientras que un amigo, Chema, la invita a su casa a una sesión de cine gore y pornográfico. Figueroa descubre en la videoteca de la Facultad unas galerías con cientos de videocintas. Poco después muere en extrañas circunstancias. Ángela descubre el cadáver y se da cuenta de que ha sufrido un infarto mientras veía una cinta de vídeo. Ángela se hace con la cinta y hace un terrible descubrimiento: se trata de una snuff movie, una película ilegal en la que se filma al asesinato real de gente inocente. La joven comienza a sospechar que en la Facultad existe una red de tráfico de este tipo de películas. Pero, ¿quién es el responsable de ella?",
-      "releaseInfo": "1996",
-      "imdbRating": "7.489"
-    },
-    {
-      "id": "tt27802226",
-      "type": "movie",
-      "name": "Noche y día, de Virginia Woolf",
-      "poster": "https://image.tmdb.org/t/p/w500/f66LddXl1UajRnWnQ7M5M3mciEH.jpg",
-      "background": "https://image.tmdb.org/t/p/original/1whoQ0wcc0GE7a5cSNG6CEhGMYu.jpg",
-      "description": "En el Londres de 1910, Katharine Hilbery  hace todo lo posible por evitar el amor y el matrimonio. Su rechazo se acentúa especialmente ante William, un viejo amigo de la familia que sus padres han elegido como candidato para ella. Frente a esa expectativa, la joven mantiene un marcado interés por las investigaciones científicas y una profunda pasión por la astronomía. Sin embargo, la situación da un giro decisivo cuando su padre, el señor Hilbery, la descubre asistiendo a una conferencia de astronomía exclusiva para hombres. Tras sorprenderla allí, la obliga a abandonar sus investigaciones científicas y a aceptar la propuesta de matrimonio de William. En medio de esa imposición familiar, Katharine conoce a Mary, una sufragista de espíritu libre. Será precisamente Mary quien la anime a dar un paso adelante, solicitar el ingreso en Cambridge y seguir persiguiendo su pasión por la astronomía.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.143"
     },
     {
       "id": "tt37799273",
@@ -371,6 +361,16 @@
       "imdbRating": "5.5"
     },
     {
+      "id": "tt27802226",
+      "type": "movie",
+      "name": "Noche y día, de Virginia Woolf",
+      "poster": "https://image.tmdb.org/t/p/w500/f66LddXl1UajRnWnQ7M5M3mciEH.jpg",
+      "background": "https://image.tmdb.org/t/p/original/1whoQ0wcc0GE7a5cSNG6CEhGMYu.jpg",
+      "description": "En el Londres de 1910, Katharine Hilbery  hace todo lo posible por evitar el amor y el matrimonio. Su rechazo se acentúa especialmente ante William, un viejo amigo de la familia que sus padres han elegido como candidato para ella. Frente a esa expectativa, la joven mantiene un marcado interés por las investigaciones científicas y una profunda pasión por la astronomía. Sin embargo, la situación da un giro decisivo cuando su padre, el señor Hilbery, la descubre asistiendo a una conferencia de astronomía exclusiva para hombres. Tras sorprenderla allí, la obliga a abandonar sus investigaciones científicas y a aceptar la propuesta de matrimonio de William. En medio de esa imposición familiar, Katharine conoce a Mary, una sufragista de espíritu libre. Será precisamente Mary quien la anime a dar un paso adelante, solicitar el ingreso en Cambridge y seguir persiguiendo su pasión por la astronomía.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.143"
+    },
+    {
       "id": "tt0762104",
       "type": "movie",
       "name": "Cómo robar un banco",
@@ -381,6 +381,16 @@
       "imdbRating": "5.8"
     },
     {
+      "id": "tt31777964",
+      "type": "movie",
+      "name": "Gurú",
+      "poster": "https://image.tmdb.org/t/p/w500/5rddv9EWcwJNpYQCDvSXPSbHZvN.jpg",
+      "background": "https://image.tmdb.org/t/p/original/t77v17Y74eIQDSITsBHtiySOGPr.jpg",
+      "description": "El ascenso de un gurú de la autoayuda que resulta ser una personalidad tóxica. Matt Vasseur es el hombre del momento. Tras abandonar la escuela secundaria, Matt es ahora el exitoso fundador de su empresa de coaching personal, \"Expand\". Atrae a grandes multitudes que esperan cada palabra suya, deseosas de recuperar el control de sus vidas. Con su impresionante trabajo, su novia comprensiva y sus innumerables fans fieles, Matt es la persona que todos aspiran a ser. Sin embargo, cuando un senador empieza a amenazar su negocio y algunos de sus seguidores empiezan a mostrar una obsesión intensa, incluso peligrosa, el mundo de Matt empieza a desmoronarse, revelando la oscuridad que se esconde tras su vida aparentemente perfecta.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.045"
+    },
+    {
       "id": "tt38785098",
       "type": "movie",
       "name": "Diario de una camarera",
@@ -389,16 +399,6 @@
       "description": "Gianina, una joven rumana, trabaja como empleada doméstica para una familia burguesa en Burdeos. Por las noches, ensaya el papel de criada con un grupo de teatro aficionado en una adaptación de *Diario de una camarera*, de Octave Mirbeau. Cuida de Louen, el hijo de sus empleadores, mientras su propia hija crece lejos de ella, en Rumanía. La ausencia materna se convierte en una herida profunda, pero, a medida que se acerca la Navidad, la promesa de un reencuentro empieza a tomar forma.",
       "releaseInfo": "2026",
       "imdbRating": "7.2"
-    },
-    {
-      "id": "tt31777964",
-      "type": "movie",
-      "name": "Gurú",
-      "poster": "https://image.tmdb.org/t/p/w500/5rddv9EWcwJNpYQCDvSXPSbHZvN.jpg",
-      "background": "https://image.tmdb.org/t/p/original/t77v17Y74eIQDSITsBHtiySOGPr.jpg",
-      "description": "El ascenso de un gurú de la autoayuda que resulta ser una personalidad tóxica. Matt Vasseur es el hombre del momento. Tras abandonar la escuela secundaria, Matt es ahora el exitoso fundador de su empresa de coaching personal, \"Expand\". Atrae a grandes multitudes que esperan cada palabra suya, deseosas de recuperar el control de sus vidas. Con su impresionante trabajo, su novia comprensiva y sus innumerables fans fieles, Matt es la persona que todos aspiran a ser. Sin embargo, cuando un senador empieza a amenazar su negocio y algunos de sus seguidores empiezan a mostrar una obsesión intensa, incluso peligrosa, el mundo de Matt empieza a desmoronarse, revelando la oscuridad que se esconde tras su vida aparentemente perfecta.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.043"
     }
   ]
 }
