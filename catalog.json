@@ -8,17 +8,17 @@
       "background": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "description": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
       "releaseInfo": "2026",
-      "imdbRating": "6.8"
+      "imdbRating": "6.7"
     },
     {
       "id": "tt31378509",
       "type": "movie",
       "name": "Dune: Parte tres",
-      "poster": "https://image.tmdb.org/t/p/w500/viQkjYdpKm73qDqx66f9xRIAwoI.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
       "background": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "description": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
       "releaseInfo": "2026",
-      "imdbRating": "7.244"
+      "imdbRating": "7.3"
     },
     {
       "id": "tt32558705",
@@ -28,17 +28,7 @@
       "background": "https://image.tmdb.org/t/p/original/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
       "description": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
       "releaseInfo": "2026",
-      "imdbRating": "7.579"
-    },
-    {
-      "id": "tt35866986",
-      "type": "movie",
-      "name": "Cómo robar un banco",
-      "poster": "https://image.tmdb.org/t/p/w500/eeYxteqkQ06xL4Bx1uMttC1q317.jpg",
-      "background": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-      "description": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.715"
+      "imdbRating": "7.6"
     },
     {
       "id": "tt45368240",
@@ -48,7 +38,27 @@
       "background": "https://image.tmdb.org/t/p/original/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
       "description": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
       "releaseInfo": "2026",
-      "imdbRating": "8.335"
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt35866986",
+      "type": "movie",
+      "name": "Cómo robar un banco",
+      "poster": "https://image.tmdb.org/t/p/w500/eeYxteqkQ06xL4Bx1uMttC1q317.jpg",
+      "background": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "description": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.707"
+    },
+    {
+      "id": "tt38773219",
+      "type": "movie",
+      "name": "Scrooge y los fantasmas de la Navidad",
+      "poster": "https://image.tmdb.org/t/p/w500/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+      "background": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "description": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.484"
     },
     {
       "id": "tt38077943",
@@ -61,14 +71,14 @@
       "imdbRating": "6.5"
     },
     {
-      "id": "tt38773219",
+      "id": "tt34374553",
       "type": "movie",
-      "name": "Scrooge y los fantasmas de la Navidad",
-      "poster": "https://image.tmdb.org/t/p/w500/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-      "background": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "description": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+      "name": "Victorian Psycho",
+      "poster": "https://image.tmdb.org/t/p/w500/2r09thBfqsWkoyGVtrxc00uYpSy.jpg",
+      "background": "https://image.tmdb.org/t/p/original/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
+      "description": "En 1858, la misteriosa institutriz Winifred Notty llega a Ensor House para educar a los hijos de la familia. Su disciplina extrema y su inquietante presencia despiertan sospechas, mientras los empleados de la mansión comienzan a desaparecer sin dejar rastro. Los dueños pronto descubren que tras su apariencia impecable se esconden secretos perturbadores.",
       "releaseInfo": "2026",
-      "imdbRating": "7.5"
+      "imdbRating": "6.483"
     },
     {
       "id": "tt34966140",
@@ -81,16 +91,6 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt34374553",
-      "type": "movie",
-      "name": "Victorian Psycho",
-      "poster": "https://image.tmdb.org/t/p/w500/2r09thBfqsWkoyGVtrxc00uYpSy.jpg",
-      "background": "https://image.tmdb.org/t/p/original/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
-      "description": "En 1858, la misteriosa institutriz Winifred Notty llega a Ensor House para educar a los hijos de la familia. Su disciplina extrema y su inquietante presencia despiertan sospechas, mientras los empleados de la mansión comienzan a desaparecer sin dejar rastro. Los dueños pronto descubren que tras su apariencia impecable se esconden secretos perturbadores.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
-    },
-    {
       "id": "tt32432428",
       "type": "movie",
       "name": "Noche de paz 2",
@@ -98,7 +98,7 @@
       "background": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
       "description": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
       "releaseInfo": "2026",
-      "imdbRating": "6.897"
+      "imdbRating": "7.0"
     },
     {
       "id": "tt38058097",
@@ -111,16 +111,6 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt15799564",
-      "type": "movie",
-      "name": "Wild Horse Nine",
-      "poster": "https://image.tmdb.org/t/p/w500/bLDrHn76oiNYiELv1qw3Tfdkqc8.jpg",
-      "background": "https://image.tmdb.org/t/p/original/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
-      "description": "Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris y Lee son enviados desde Santiago a la Isla de Pascua por su jefa de la oficina, MJ. Entre las emblemáticas estatuas de la isla, y mientras los veteranos compañeros lidian con sus oscuros pasados ​​y conspiraciones actuales, el nuevo vínculo que Chris establece con un par de estudiantes rebeldes amenaza con desbaratar el viaje de todos a este remoto paraíso.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.907"
-    },
-    {
       "id": "tt0087182",
       "type": "movie",
       "name": "Dune",
@@ -128,37 +118,27 @@
       "background": "https://image.tmdb.org/t/p/original/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
       "description": "Por orden imperial la familia Atreides deberá hacerse cargo de la explotación del desértico planeta de Arrakis, conocido también como Dune, el único planeta donde se encuentra 'la especia', una potente droga que, además, es necesaria para los vuelos espaciales.",
       "releaseInfo": "1985",
-      "imdbRating": "6.202"
+      "imdbRating": "6.201"
+    },
+    {
+      "id": "tt15799564",
+      "type": "movie",
+      "name": "Wild Horse Nine",
+      "poster": "https://image.tmdb.org/t/p/w500/bLDrHn76oiNYiELv1qw3Tfdkqc8.jpg",
+      "background": "https://image.tmdb.org/t/p/original/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+      "description": "Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris y Lee son enviados desde Santiago a la Isla de Pascua por su jefa de la oficina, MJ. Entre las emblemáticas estatuas de la isla, y mientras los veteranos compañeros lidian con sus oscuros pasados ​​y conspiraciones actuales, el nuevo vínculo que Chris establece con un par de estudiantes rebeldes amenaza con desbaratar el viaje de todos a este remoto paraíso.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9"
     },
     {
       "id": "tt37281055",
       "type": "movie",
       "name": "Buddy",
       "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
-      "background": "https://image.tmdb.org/t/p/original/uBkXwmrivl2A3hI5ovLkB2tCmnk.jpg",
+      "background": "https://image.tmdb.org/t/p/original/kghxBvN7f3vUt377yjO4ygbefYN.jpg",
       "description": "Un mágico unicornio naranja que canta retiene a su elenco como rehén en una dimensión surrealista de programa de televisión, mientras se vuelve cada vez más demente.",
       "releaseInfo": "2026",
-      "imdbRating": "6.683"
-    },
-    {
-      "id": "tt35298123",
-      "type": "movie",
-      "name": "Adolescencia, sexo y muerte en campamento Miasma",
-      "poster": "https://image.tmdb.org/t/p/w500/8UTCpwvHxWPllCJ7YnaCbffmYyD.jpg",
-      "background": "https://image.tmdb.org/t/p/original/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
-      "description": "Tras años de secuelas cutres y un fandom en declive, la franquicia slasher 'Camp Miasma' es puesta en manos de una joven y entusiasta directora para que la resucite. Pero cuando visita a la estrella de la película original, una actriz que ahora vive recluida y envuelta en misterio, las dos caen en una espiral de sangre, deseo, miedo y delirio.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2"
-    },
-    {
-      "id": "tt37304295",
-      "type": "movie",
-      "name": "Fatherland",
-      "poster": "https://image.tmdb.org/t/p/w500/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
-      "background": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
-      "description": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.021"
+      "imdbRating": "6.675"
     },
     {
       "id": "tt32332915",
@@ -168,7 +148,27 @@
       "background": "https://image.tmdb.org/t/p/original/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
       "description": "Cuando el joven e ingenuo Elliot consigue un emocionante trabajo para Erika Tracy, una reconocida artista, ícono y provocadora, sus fantasías se hacen realidad cuando ella lo elige para convertirlo en su musa sexual. Pero Elliot pronto descubre que la situación lo supera, mientras Erika lo conduce por un viaje mucho más profundo de lo que jamás habría imaginado, adentrándolo en un mundo de sexo, obsesión, poder, traición y asesinato.",
       "releaseInfo": "2026",
-      "imdbRating": "5.8"
+      "imdbRating": "5.826"
+    },
+    {
+      "id": "tt37304295",
+      "type": "movie",
+      "name": "Fatherland",
+      "poster": "https://image.tmdb.org/t/p/w500/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
+      "background": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+      "description": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt35298123",
+      "type": "movie",
+      "name": "Adolescencia, sexo y muerte en campamento Miasma",
+      "poster": "https://image.tmdb.org/t/p/w500/8UTCpwvHxWPllCJ7YnaCbffmYyD.jpg",
+      "background": "https://image.tmdb.org/t/p/original/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
+      "description": "Tras años de secuelas cutres y un fandom en declive, la franquicia slasher 'Camp Miasma' es puesta en manos de una joven y entusiasta directora para que la resucite. Pero cuando visita a la estrella de la película original, una actriz que ahora vive recluida y envuelta en misterio, las dos caen en una espiral de sangre, deseo, miedo y delirio.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.164"
     },
     {
       "id": "tt14523706",
@@ -198,7 +198,7 @@
       "background": "https://image.tmdb.org/t/p/original/kkierrbus8z4QpsexmSg8QSKqak.jpg",
       "description": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
       "releaseInfo": "2026",
-      "imdbRating": "7.6"
+      "imdbRating": "7.581"
     },
     {
       "id": "tt32888226",
@@ -221,16 +221,6 @@
       "imdbRating": "6.068"
     },
     {
-      "id": "tt25399154",
-      "type": "movie",
-      "name": "Rose",
-      "poster": "https://image.tmdb.org/t/p/w500/3myAuZIQdQNrAXpQKA4zk5Z163s.jpg",
-      "background": "https://image.tmdb.org/t/p/original/1KUzZMCBOtInUFoGUEJJsQyQKVi.jpg",
-      "description": "En medio de la agitación de la Guerra de los Treinta Años, un misterioso soldado aparece en una apartada aldea protestante afirmando ser el heredero de una mansión abandonada hace mucho tiempo. Su búsqueda de reconocimiento y aceptación se ve complicada por un secreto: ha llegado a la aldea bajo una identidad y un nombre falsos, y fingiendo pertenecer a otro género. Sin embargo, Rose —que es el verdadero nombre del soldado— no se detendrá ante nada para lograr sus objetivos.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.685"
-    },
-    {
       "id": "tt27706593",
       "type": "movie",
       "name": "Los rivales de Amziah King",
@@ -238,27 +228,27 @@
       "background": "https://image.tmdb.org/t/p/original/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
       "description": "En lo más profundo de los bosques de la Oklahoma rural, el carismático y musicalmente dotado Amziah King lidera una banda de inadaptados que tocan bluegrass mientras supervisa la principal operación de fabricación de miel del pueblo. Cuando la hija adoptiva de Amziah, Kateri, regresa inesperadamente, él trata de renovar su conexión y crear un negocio familiar. Pero el juego de la miel es despiadado, y los rivales de Amziah amenazan con destruir todo lo que ha construido.",
       "releaseInfo": "2026",
-      "imdbRating": "6.6"
+      "imdbRating": "6.591"
     },
     {
-      "id": "tt32104007",
+      "id": "tt25399154",
       "type": "movie",
-      "name": "Washington. El origen de un líder",
-      "poster": "https://image.tmdb.org/t/p/w500/kp3TpqkiDgRkLSJgrnWdGXGl7hD.jpg",
-      "background": "https://image.tmdb.org/t/p/original/mj3RFamNUleZB94zMWgGnJkQCAH.jpg",
-      "description": "Antes de liderar una nación, George Washington era un joven soldado en un conflicto global. Con alianzas desmoronándose y la guerra acercándose, debe elegir en quién confiar y enfrentar al líder en que se está convirtiendo.",
+      "name": "Rose",
+      "poster": "https://image.tmdb.org/t/p/w500/3myAuZIQdQNrAXpQKA4zk5Z163s.jpg",
+      "background": "https://image.tmdb.org/t/p/original/1KUzZMCBOtInUFoGUEJJsQyQKVi.jpg",
+      "description": "En medio de la agitación de la Guerra de los Treinta Años, un misterioso soldado aparece en una apartada aldea protestante afirmando ser el heredero de una mansión abandonada hace mucho tiempo. Su búsqueda de reconocimiento y aceptación se ve complicada por un secreto: ha llegado a la aldea bajo una identidad y un nombre falsos, y fingiendo pertenecer a otro género. Sin embargo, Rose —que es el verdadero nombre del soldado— no se detendrá ante nada para lograr sus objetivos.",
       "releaseInfo": "2026",
-      "imdbRating": "7.66"
+      "imdbRating": "7.7"
     },
     {
-      "id": "tt50828736",
+      "id": "tt36491653",
       "type": "movie",
-      "name": "Las cinco calaveras",
-      "poster": "https://image.tmdb.org/t/p/w500/vOSHLHxyS3znDuCJ33zV1ddfXRz.jpg",
-      "background": "https://image.tmdb.org/t/p/original/v983ulb1N7whpdheCLBPDmXkltD.jpg",
-      "description": "Gira en torno a cinco meigas quemadas en la hoguera cuyos espíritus, a través de las calaveras, leen el corazón de quienes se acercan y exigen que las parejas se besen ante ellas para comprobar la verdad de su amor.",
-      "releaseInfo": "2026",
-      "imdbRating": "3.0"
+      "name": "Un simple accidente",
+      "poster": "https://image.tmdb.org/t/p/w500/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
+      "background": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
+      "description": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
+      "releaseInfo": "2025",
+      "imdbRating": "7.139"
     },
     {
       "id": "tt35727399",
@@ -271,16 +261,6 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt36491653",
-      "type": "movie",
-      "name": "Un simple accidente",
-      "poster": "https://image.tmdb.org/t/p/w500/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
-      "background": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
-      "description": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
-      "releaseInfo": "2025",
-      "imdbRating": "7.145"
-    },
-    {
       "id": "tt2467700",
       "type": "movie",
       "name": "Rebelión en la Granja",
@@ -291,14 +271,24 @@
       "imdbRating": "6.2"
     },
     {
-      "id": "tt36639956",
+      "id": "tt32104007",
       "type": "movie",
-      "name": "Chico de hierro",
-      "poster": "https://image.tmdb.org/t/p/w500/u1pOihB5pQVKDltJI4SponBvbd0.jpg",
-      "background": "https://image.tmdb.org/t/p/original/15xJ819H4W6bBt5buS9wHJ86HTp.jpg",
-      "description": "En la Francia rural, Christophe (10 años) intenta estar a la altura de su padre, un hombre rígido y distante, en la granja familiar. Sin embargo, el niño empieza a inclinarse y a desplomarse sin previo aviso: en el tractor, en la escuela, durante la cena... Un médico encuentra la solución: Christophe debe llevar un corsé de hierro para mantenerse erguido. Obligado a reinventar su vida lejos de la granja, Christophe descubre una nueva pasión por la música, conoce a una nueva amiga y la sigue en sus primeras travesuras. Pero ¿acaso servirá todo esto para corregir lo que está desequilibrado?",
+      "name": "Washington. El origen de un líder",
+      "poster": "https://image.tmdb.org/t/p/w500/kp3TpqkiDgRkLSJgrnWdGXGl7hD.jpg",
+      "background": "https://image.tmdb.org/t/p/original/mj3RFamNUleZB94zMWgGnJkQCAH.jpg",
+      "description": "Antes de liderar una nación, George Washington era un joven soldado en un conflicto global. Con alianzas desmoronándose y la guerra acercándose, debe elegir en quién confiar y enfrentar al líder en que se está convirtiendo.",
       "releaseInfo": "2026",
-      "imdbRating": "8.1"
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt50828736",
+      "type": "movie",
+      "name": "Las cinco calaveras",
+      "poster": "https://image.tmdb.org/t/p/w500/vOSHLHxyS3znDuCJ33zV1ddfXRz.jpg",
+      "background": "https://image.tmdb.org/t/p/original/v983ulb1N7whpdheCLBPDmXkltD.jpg",
+      "description": "Gira en torno a cinco meigas quemadas en la hoguera cuyos espíritus, a través de las calaveras, leen el corazón de quienes se acercan y exigen que las parejas se besen ante ellas para comprobar la verdad de su amor.",
+      "releaseInfo": "2026",
+      "imdbRating": "3.0"
     },
     {
       "id": "tt0117883",
@@ -309,6 +299,16 @@
       "description": "Ángela, licenciada en ciencias de la información, prepara su tesis sobre la violencia audiovisual. Su director, Figueroa, se compromete a buscarle películas, mientras que un amigo, Chema, la invita a su casa a una sesión de cine gore y pornográfico. Figueroa descubre en la videoteca de la Facultad unas galerías con cientos de videocintas. Poco después muere en extrañas circunstancias. Ángela descubre el cadáver y se da cuenta de que ha sufrido un infarto mientras veía una cinta de vídeo. Ángela se hace con la cinta y hace un terrible descubrimiento: se trata de una snuff movie, una película ilegal en la que se filma al asesinato real de gente inocente. La joven comienza a sospechar que en la Facultad existe una red de tráfico de este tipo de películas. Pero, ¿quién es el responsable de ella?",
       "releaseInfo": "1996",
       "imdbRating": "7.494"
+    },
+    {
+      "id": "tt36639956",
+      "type": "movie",
+      "name": "Chico de hierro",
+      "poster": "https://image.tmdb.org/t/p/w500/u1pOihB5pQVKDltJI4SponBvbd0.jpg",
+      "background": "https://image.tmdb.org/t/p/original/15xJ819H4W6bBt5buS9wHJ86HTp.jpg",
+      "description": "En la Francia rural, Christophe (10 años) intenta estar a la altura de su padre, un hombre rígido y distante, en la granja familiar. Sin embargo, el niño empieza a inclinarse y a desplomarse sin previo aviso: en el tractor, en la escuela, durante la cena... Un médico encuentra la solución: Christophe debe llevar un corsé de hierro para mantenerse erguido. Obligado a reinventar su vida lejos de la granja, Christophe descubre una nueva pasión por la música, conoce a una nueva amiga y la sigue en sus primeras travesuras. Pero ¿acaso servirá todo esto para corregir lo que está desequilibrado?",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1"
     },
     {
       "id": "tt27192640",
@@ -331,6 +331,26 @@
       "imdbRating": "6.4"
     },
     {
+      "id": "tt27802226",
+      "type": "movie",
+      "name": "Noche y día, de Virginia Woolf",
+      "poster": "https://image.tmdb.org/t/p/w500/f66LddXl1UajRnWnQ7M5M3mciEH.jpg",
+      "background": "https://image.tmdb.org/t/p/original/1whoQ0wcc0GE7a5cSNG6CEhGMYu.jpg",
+      "description": "Katharine Hilbery, una astrónoma apasionada que vive en la Inglaterra de principios del siglo XX y hace todo lo posible por evitar el amor romántico, el matrimonio y las expectativas sociales tradicionales. En un momento en que el patriarcado eduardiano aún domina, Katharine desafía con audacia esas normas, equilibrando su carrera científica con la lucha por definir lo que realmente quiere de la vida.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt38785098",
+      "type": "movie",
+      "name": "Diario de una camarera",
+      "poster": "https://image.tmdb.org/t/p/w500/4s2tTxThQlcgbbMpcWsbmVvlcYG.jpg",
+      "background": "https://image.tmdb.org/t/p/original/dLY9SSDLgvWek6QwrDPWwUbz4fQ.jpg",
+      "description": "Gianina, una joven rumana, trabaja como empleada doméstica para una familia burguesa en Burdeos. Por las noches, ensaya el papel de criada con un grupo de teatro aficionado en una adaptación de *Diario de una camarera*, de Octave Mirbeau. Cuida de Louen, el hijo de sus empleadores, mientras su propia hija crece lejos de ella, en Rumanía. La ausencia materna se convierte en una herida profunda, pero, a medida que se acerca la Navidad, la promesa de un reencuentro empieza a tomar forma.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2"
+    },
+    {
       "id": "tt34347792",
       "type": "movie",
       "name": "Todo el mundo quiere a Bill Evans",
@@ -351,26 +371,6 @@
       "imdbRating": "6.0"
     },
     {
-      "id": "tt38785098",
-      "type": "movie",
-      "name": "Diario de una camarera",
-      "poster": "https://image.tmdb.org/t/p/w500/4s2tTxThQlcgbbMpcWsbmVvlcYG.jpg",
-      "background": "https://image.tmdb.org/t/p/original/dLY9SSDLgvWek6QwrDPWwUbz4fQ.jpg",
-      "description": "Gianina, una joven rumana, trabaja como empleada doméstica para una familia burguesa en Burdeos. Por las noches, ensaya el papel de criada con un grupo de teatro aficionado en una adaptación de *Diario de una camarera*, de Octave Mirbeau. Cuida de Louen, el hijo de sus empleadores, mientras su propia hija crece lejos de ella, en Rumanía. La ausencia materna se convierte en una herida profunda, pero, a medida que se acerca la Navidad, la promesa de un reencuentro empieza a tomar forma.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt27802226",
-      "type": "movie",
-      "name": "Noche y día, de Virginia Woolf",
-      "poster": "https://image.tmdb.org/t/p/w500/f66LddXl1UajRnWnQ7M5M3mciEH.jpg",
-      "background": "https://image.tmdb.org/t/p/original/1whoQ0wcc0GE7a5cSNG6CEhGMYu.jpg",
-      "description": "En el Londres de 1910, Katharine Hilbery  hace todo lo posible por evitar el amor y el matrimonio. Su rechazo se acentúa especialmente ante William, un viejo amigo de la familia que sus padres han elegido como candidato para ella. Frente a esa expectativa, la joven mantiene un marcado interés por las investigaciones científicas y una profunda pasión por la astronomía. Sin embargo, la situación da un giro decisivo cuando su padre, el señor Hilbery, la descubre asistiendo a una conferencia de astronomía exclusiva para hombres. Tras sorprenderla allí, la obliga a abandonar sus investigaciones científicas y a aceptar la propuesta de matrimonio de William. En medio de esa imposición familiar, Katharine conoce a Mary, una sufragista de espíritu libre. Será precisamente Mary quien la anime a dar un paso adelante, solicitar el ingreso en Cambridge y seguir persiguiendo su pasión por la astronomía.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.143"
-    },
-    {
       "id": "tt30388264",
       "type": "movie",
       "name": "El violinista",
@@ -378,17 +378,7 @@
       "background": "https://image.tmdb.org/t/p/original/cM880xhKvr8vp7nfacFi8g6wWkG.jpg",
       "description": "Nos encontramos en Singapur, a finales de la década de 1930. Kai y Fei son amigos de la infancia y aspirantes a violinistas. Cuando Japón invade Malaya en 1941, Kai decide renunciar a su carrera musical para unirse a las fuerzas antijaponesas. Tras la guerra, Kai desaparece. Decidida a encontrarlo, Fei actúa por todo el Sudeste Asiático mientras busca cualquier noticia sobre él. Sin embargo, a medida que pasa el tiempo, Fei debe decidir si ha de encontrar su propia música para definir los años que le quedan de vida.",
       "releaseInfo": "2026",
-      "imdbRating": "0.0"
-    },
-    {
-      "id": "tt39368030",
-      "type": "movie",
-      "name": "El día que ella volvió",
-      "poster": "https://image.tmdb.org/t/p/w500/5QMVkPJeLRyFjF7mduiYvGPjIcD.jpg",
-      "background": "https://image.tmdb.org/t/p/original/rxqC1iE9Io09mlU0NIWJiLRaoRd.jpg",
-      "description": "Tras terminar el rodaje de una película independiente, una actriz tiene que dar tres entrevistas sobre ella. Después, en clase de interpretación, su profesora le pide que recree las entrevistas. Pero, por alguna razón, no es capaz de recordarlas.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.9"
+      "imdbRating": "7.0"
     },
     {
       "id": "tt31777964",
@@ -398,7 +388,17 @@
       "background": "https://image.tmdb.org/t/p/original/t77v17Y74eIQDSITsBHtiySOGPr.jpg",
       "description": "El ascenso de un gurú de la autoayuda que resulta ser una personalidad tóxica. Matt Vasseur es el hombre del momento. Tras abandonar la escuela secundaria, Matt es ahora el exitoso fundador de su empresa de coaching personal, \"Expand\". Atrae a grandes multitudes que esperan cada palabra suya, deseosas de recuperar el control de sus vidas. Con su impresionante trabajo, su novia comprensiva y sus innumerables fans fieles, Matt es la persona que todos aspiran a ser. Sin embargo, cuando un senador empieza a amenazar su negocio y algunos de sus seguidores empiezan a mostrar una obsesión intensa, incluso peligrosa, el mundo de Matt empieza a desmoronarse, revelando la oscuridad que se esconde tras su vida aparentemente perfecta.",
       "releaseInfo": "2026",
-      "imdbRating": "6.051"
+      "imdbRating": "6.056"
+    },
+    {
+      "id": "tt33022406",
+      "type": "movie",
+      "name": "Hansel y Gretel: Misión \"La Bella Durmiente\"",
+      "poster": "https://image.tmdb.org/t/p/w500/zkxuUmyKYirrtzhasEHYCRIEDOv.jpg",
+      "background": "https://image.tmdb.org/t/p/original/xlve23Xezg4WQ1LgKZCKVK9tjMw.jpg",
+      "description": "",
+      "releaseInfo": "2026",
+      "imdbRating": "4.0"
     }
   ]
 }
