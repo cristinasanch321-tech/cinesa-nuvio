@@ -8,27 +8,17 @@
       "background": "https://image.tmdb.org/t/p/original/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
       "description": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
       "releaseInfo": "2026",
-      "imdbRating": "6.504"
+      "imdbRating": "6.487"
     },
     {
       "id": "tt31378509",
       "type": "movie",
       "name": "Dune: Parte tres",
       "poster": "https://image.tmdb.org/t/p/w500/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
-      "background": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "background": "https://image.tmdb.org/t/p/original/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
       "description": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
       "releaseInfo": "2026",
-      "imdbRating": "7.41"
-    },
-    {
-      "id": "tt36408401",
-      "type": "movie",
-      "name": "Las nuevas desventuras de Cliff Booth",
-      "poster": "https://image.tmdb.org/t/p/w500/bu9aPZIKEvMbdGnFvC3XCMsC7JJ.jpg",
-      "background": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-      "description": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.246"
+      "imdbRating": "7.407"
     },
     {
       "id": "tt26735127",
@@ -38,7 +28,17 @@
       "background": "https://image.tmdb.org/t/p/original/a8xudyesPoFALJ7l56MY27MJivu.jpg",
       "description": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
       "releaseInfo": "2026",
-      "imdbRating": "6.958"
+      "imdbRating": "6.903"
+    },
+    {
+      "id": "tt36408401",
+      "type": "movie",
+      "name": "Las nuevas desventuras de Cliff Booth",
+      "poster": "https://image.tmdb.org/t/p/w500/bu9aPZIKEvMbdGnFvC3XCMsC7JJ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "description": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3"
     },
     {
       "id": "tt28228084",
@@ -48,7 +48,7 @@
       "background": "https://image.tmdb.org/t/p/original/tInyP783MTHruydmJMSo7mfag1U.jpg",
       "description": "",
       "releaseInfo": "2026",
-      "imdbRating": "5.7"
+      "imdbRating": "6.0"
     },
     {
       "id": "tt34966140",
@@ -58,7 +58,7 @@
       "background": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
       "description": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
       "releaseInfo": "2026",
-      "imdbRating": "6.8"
+      "imdbRating": "6.747"
     },
     {
       "id": "tt45368240",
@@ -68,17 +68,17 @@
       "background": "https://image.tmdb.org/t/p/original/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
       "description": "Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
       "releaseInfo": "2026",
-      "imdbRating": "8.249"
+      "imdbRating": "8.3"
     },
     {
       "id": "tt38058097",
       "type": "movie",
       "name": "Club Kid",
       "poster": "https://image.tmdb.org/t/p/w500/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
-      "background": "https://image.tmdb.org/t/p/original/1Dpk5rfOwzegr9UvpHYpBEMdXSm.jpg",
+      "background": "https://image.tmdb.org/t/p/original/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
       "description": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
       "releaseInfo": "2026",
-      "imdbRating": "7.662"
+      "imdbRating": "7.6"
     },
     {
       "id": "tt32557122",
@@ -88,7 +88,7 @@
       "background": "https://image.tmdb.org/t/p/original/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "description": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
       "releaseInfo": "2027",
-      "imdbRating": "6.9"
+      "imdbRating": "7.196"
     },
     {
       "id": "tt38077943",
@@ -98,7 +98,7 @@
       "background": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
       "description": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
       "releaseInfo": "2026",
-      "imdbRating": "6.459"
+      "imdbRating": "6.507"
     },
     {
       "id": "tt37304295",
@@ -108,7 +108,7 @@
       "background": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
       "description": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
       "releaseInfo": "2026",
-      "imdbRating": "7.19"
+      "imdbRating": "7.2"
     },
     {
       "id": "tt31349844",
@@ -118,7 +118,7 @@
       "background": "https://image.tmdb.org/t/p/original/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
       "description": "Un exsoldado se ve envuelto en una brutal carrera contrarreloj cuando una entrega médica crucial los convierte, a él y a su inesperada compañera, en el objetivo de un cártel despiadado. A medida que la misión se transforma en una cacería mortal, cada desvío, retraso y bala los acerca más al fracaso. Acosados ​​por la traición desde todos los frentes, deberán sobrevivir a la persecución y entregar su carga para salvar la vida de una niña.",
       "releaseInfo": "2027",
-      "imdbRating": "8.011"
+      "imdbRating": "8.01"
     },
     {
       "id": "tt37967547",
@@ -128,7 +128,7 @@
       "background": "https://image.tmdb.org/t/p/original/o7aTuyeSTmmXwYCc2aRRBEDI5V2.jpg",
       "description": "A finales de la década de 1960, en Gran Bretaña, el magnate de los medios de comunicación Rupert Murdoch adquiere el periódico The Sun, que atravesaba dificultades, y se propone cambiar su rumbo editorial y noticioso por completo. Junto al director Larry Lamb, Murdoch reinventa el periódico como un tabloide atrevido y provocador, cambiando el panorama del periodismo británico y sentando las bases de un imperio mediático.",
       "releaseInfo": "2027",
-      "imdbRating": "6.3"
+      "imdbRating": "6.267"
     },
     {
       "id": "tt32432428",
@@ -138,7 +138,7 @@
       "background": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
       "description": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
       "releaseInfo": "2026",
-      "imdbRating": "7.0"
+      "imdbRating": "6.964"
     },
     {
       "id": "tt34491649",
@@ -171,36 +171,6 @@
       "imdbRating": "5.807"
     },
     {
-      "id": "tt36491653",
-      "type": "movie",
-      "name": "Un simple accidente",
-      "poster": "https://image.tmdb.org/t/p/w500/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
-      "background": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
-      "description": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
-      "releaseInfo": "2025",
-      "imdbRating": "7.15"
-    },
-    {
-      "id": "tt32329539",
-      "type": "movie",
-      "name": "Crawlers (Arácnidos)",
-      "poster": "https://image.tmdb.org/t/p/w500/lsSu0VlpdnQgNer3EYp81444awE.jpg",
-      "background": "https://image.tmdb.org/t/p/original/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
-      "description": "Cuando un hombre regresa de un viaje albergando sin saberlo una nueva raza de arácnidos, los habitantes de un bloque de apartamentos son puestos en cuarentena y abandonados a su suerte contra una plaga de arañas venenosas.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.915"
-    },
-    {
-      "id": "tt14523706",
-      "type": "movie",
-      "name": "Puella Magi Madoka Magica. La película: La noche de Walpurgis - El ascenso",
-      "poster": "https://image.tmdb.org/t/p/w500/9szX9jqjCwrBVp4Ggo98dJvyeOZ.jpg",
-      "background": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg",
-      "description": "Akemi Homura, que se convirtió en un demonio por su devoción a Madoka Kaname. En un mundo recién creado, las chicas mágicas vuelven a aparecer. Los engranajes del mundo de Puella Magi Madoka Magica comienzan a girar lentamente de nuevo.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.844"
-    },
-    {
       "id": "tt39094466",
       "type": "movie",
       "name": "Look Back",
@@ -219,6 +189,36 @@
       "description": "Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
       "releaseInfo": "2026",
       "imdbRating": "7.0"
+    },
+    {
+      "id": "tt14523706",
+      "type": "movie",
+      "name": "Puella Magi Madoka Magica. La película: La noche de Walpurgis - El ascenso",
+      "poster": "https://image.tmdb.org/t/p/w500/9szX9jqjCwrBVp4Ggo98dJvyeOZ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/xzm3RfWh932rS28WErNC3u8qzVm.jpg",
+      "description": "Akemi Homura, que se convirtió en un demonio por su devoción a Madoka Kaname. En un mundo recién creado, las chicas mágicas vuelven a aparecer. Los engranajes del mundo de Puella Magi Madoka Magica comienzan a girar lentamente de nuevo.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.844"
+    },
+    {
+      "id": "tt36491653",
+      "type": "movie",
+      "name": "Un simple accidente",
+      "poster": "https://image.tmdb.org/t/p/w500/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
+      "background": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
+      "description": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
+      "releaseInfo": "2025",
+      "imdbRating": "7.15"
+    },
+    {
+      "id": "tt32329539",
+      "type": "movie",
+      "name": "Crawlers (Arácnidos)",
+      "poster": "https://image.tmdb.org/t/p/w500/lsSu0VlpdnQgNer3EYp81444awE.jpg",
+      "background": "https://image.tmdb.org/t/p/original/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
+      "description": "Cuando un hombre regresa de un viaje albergando sin saberlo una nueva raza de arácnidos, los habitantes de un bloque de apartamentos son puestos en cuarentena y abandonados a su suerte contra una plaga de arañas venenosas.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.871"
     },
     {
       "id": "tt2467700",
@@ -251,6 +251,16 @@
       "imdbRating": "8.0"
     },
     {
+      "id": "tt37341481",
+      "type": "movie",
+      "name": "Sucederá esta noche",
+      "poster": "https://image.tmdb.org/t/p/w500/27972Yt9Bp8TBtc37nBw4Szo4JV.jpg",
+      "background": "https://image.tmdb.org/t/p/original/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
+      "description": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3"
+    },
+    {
       "id": "tt41830798",
       "type": "movie",
       "name": "We are Aliens",
@@ -271,16 +281,6 @@
       "imdbRating": "6.0"
     },
     {
-      "id": "tt37341481",
-      "type": "movie",
-      "name": "Sucederá esta noche",
-      "poster": "https://image.tmdb.org/t/p/w500/27972Yt9Bp8TBtc37nBw4Szo4JV.jpg",
-      "background": "https://image.tmdb.org/t/p/original/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
-      "description": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3"
-    },
-    {
       "id": "tt29612071",
       "type": "movie",
       "name": "Charlie el superperro",
@@ -298,7 +298,7 @@
       "background": "https://image.tmdb.org/t/p/original/iQMFLm9Te2IuJTr08RdBLKTGw8n.jpg",
       "description": "Septiembre de 1940, se instaura el régimen de Pétain. Henri Marre, de 49 años, llega a Vichy sin dinero ni contactos, lejos de su mujer y sus hijos. Ve en la nueva administración la oportunidad de ocupar por fin el lugar que cree merecer. En su maleta lleva su tratado político autopublicado, Notre Salut, donde defiende sus convicciones patrióticas y sus métodos de ingeniero; su credo es “ganar en eficacia” para sacar a Francia de la debacle. Pero quizá Henri, ante todo, intenta huir de su propia debacle.",
       "releaseInfo": "2027",
-      "imdbRating": "6.624"
+      "imdbRating": "6.639"
     },
     {
       "id": "tt38785098",
@@ -331,16 +331,6 @@
       "imdbRating": "6.1"
     },
     {
-      "id": "tt36646880",
-      "type": "movie",
-      "name": "Historias paralelas",
-      "poster": "https://image.tmdb.org/t/p/w500/skVHP9WjL0N7urDMJGXev2RwoK8.jpg",
-      "background": "https://image.tmdb.org/t/p/original/mJxnzi4GNQ5i9HGLcTwyrqCEKkl.jpg",
-      "description": "En busca de inspiración para su nueva novela, Sylvie espía a sus vecinos de enfrente. Cuando contrata al joven Adam para que la ayude con su rutina diaria, no imagina que él pondrá su vida y su obra patas arriba, hasta que la ficción que había imaginado supera la realidad de todos ellos.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.8"
-    },
-    {
       "id": "tt50828736",
       "type": "movie",
       "name": "Las cinco calaveras",
@@ -349,6 +339,26 @@
       "description": "Gira en torno a cinco meigas quemadas en la hoguera cuyos espíritus, a través de las calaveras, leen el corazón de quienes se acercan y exigen que las parejas se besen ante ellas para comprobar la verdad de su amor.",
       "releaseInfo": "2026",
       "imdbRating": "6.5"
+    },
+    {
+      "id": "tt39368030",
+      "type": "movie",
+      "name": "El día que ella volvió",
+      "poster": "https://image.tmdb.org/t/p/w500/5QMVkPJeLRyFjF7mduiYvGPjIcD.jpg",
+      "background": "https://image.tmdb.org/t/p/original/rxqC1iE9Io09mlU0NIWJiLRaoRd.jpg",
+      "description": "Tras terminar el rodaje de una película independiente, una actriz tiene que dar tres entrevistas sobre ella. Después, en clase de interpretación, su profesora le pide que recree las entrevistas. Pero, por alguna razón, no es capaz de recordarlas.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.4"
+    },
+    {
+      "id": "tt36646880",
+      "type": "movie",
+      "name": "Historias paralelas",
+      "poster": "https://image.tmdb.org/t/p/w500/skVHP9WjL0N7urDMJGXev2RwoK8.jpg",
+      "background": "https://image.tmdb.org/t/p/original/mJxnzi4GNQ5i9HGLcTwyrqCEKkl.jpg",
+      "description": "En busca de inspiración para su nueva novela, Sylvie espía a sus vecinos de enfrente. Cuando contrata al joven Adam para que la ayude con su rutina diaria, no imagina que él pondrá su vida y su obra patas arriba, hasta que la ficción que había imaginado supera la realidad de todos ellos.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.8"
     },
     {
       "id": "tt14321398",
@@ -369,16 +379,6 @@
       "description": "",
       "releaseInfo": "2026",
       "imdbRating": "7.662"
-    },
-    {
-      "id": "tt39368030",
-      "type": "movie",
-      "name": "El día que ella volvió",
-      "poster": "https://image.tmdb.org/t/p/w500/5QMVkPJeLRyFjF7mduiYvGPjIcD.jpg",
-      "background": "https://image.tmdb.org/t/p/original/rxqC1iE9Io09mlU0NIWJiLRaoRd.jpg",
-      "description": "Tras terminar el rodaje de una película independiente, una actriz tiene que dar tres entrevistas sobre ella. Después, en clase de interpretación, su profesora le pide que recree las entrevistas. Pero, por alguna razón, no es capaz de recordarlas.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.4"
     },
     {
       "id": "tt40036377",
